@@ -1,0 +1,52 @@
+Prompts For Automation
+
+Prompt #1
+
+Upload this video that we just created to my youtube channel using zapier. I have google drive and youtube connection enabled in zapier. And I have installed the google drive for desktop app with a folder named "videos to backup" on my desktop which is automatically backed up to drive so you can use that to get a video link to upload to youtube. 
+
+Prompt #2
+
+Set up a scheduled task that runs every day at 8:00 a.m. in my time zone and makes and publishes a YouTube Short completely on its own, using the faceless-shorts skill. I don't want to be asked anything during a run: make every decision yourself.
+
+BEFORE YOU CREATE THE TASK, check these once and tell me what's missing:
+
+The faceless-shorts skill is installed and works on my computer (run its setup and selftest if they haven't passed yet).
+
+My computer is linked to Claude through the desktop app. The task needs my computer, because the video is rendered there.
+
+Zapier is connected here, with YouTube and Google Drive connected inside Zapier.
+
+Google Drive for desktop is installed and syncing a folder. Ask me for the folder's name once, here at setup, and write it into the task.
+
+EACH DAILY RUN MUST DO THIS, IN ORDER:
+
+Find the idea. Search the web for what's trending and getting shared right now: science, space, the human body, history, survival and "what if" questions. Pick the one topic with the strongest viral potential: a curiosity hook that makes people stop scrolling, a surprising answer, and something a 30 to 40 second Short can explain. Read the log file ~/faceless-shorts/_published.md and never repeat a topic already in it.
+
+Choose the style. Pick the best of the skill's styles for this topic using the skill's own guide. Read that style's STYLE.md in full.
+
+Write the script. Follow the skill's script rules: about 100 words, a hook question first, a twist, and a last line that loops back to the start. Check every fact against a reliable source and list the sources in script.json. Write your own original script; never copy another creator's. Write a title: short, curious, under 60 characters, ending in #shorts.
+
+Make the video. Skip the skill's intake and "Build it?" steps and use its defaults (AI voice, built-in music). Create the project, generate the voiceover and word timings, write the shots, and run the skill's full QA: render the contact sheet, look at every frame, and fix anything wrong before the final render. Never publish a video you haven't checked.
+
+Hand it to Drive. Copy the finished MP4 into my Drive-synced folder, named exactly as the title (without "#shorts").
+
+Publish it. With Zapier's Google Drive "Find a File" action, search for the file by name (video files only), retrying every 2 minutes for up to 20 minutes while Drive syncs. Then use Zapier's YouTube "Upload Video" action. For the video field, pass the "file" value from the Drive search result, not the Drive download link (that link needs a sign-in and fails). Settings:
+
+privacy: public
+
+title: the title from step 3, unchanged
+
+description: one or two catchy sentences plus 3 to 5 hashtags
+
+tags: 5 relevant tags
+
+category: the best fit (usually Science & Technology or Education, never the default)
+
+made for kids: false
+
+Log it. Add a line to ~/faceless-shorts/_published.md: the date, topic, style, title and YouTube link.
+
+Report. Send me a short message with the title, the link, and anything you fixed during QA. If any step fails, say which step failed and why, and don't publish a half-finished video.
+
+AFTER SETUP, do one full run right away so I can see it working. Then confirm the task's schedule and whether its runs are set to approve automatically. If they aren't, tell me where to switch that on.
+
