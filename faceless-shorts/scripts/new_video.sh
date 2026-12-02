@@ -14,6 +14,11 @@ SRC="$SKILL/styles/$STYLE/example"
 DST="$PARENT/$NAME"
 [ -e "$DST" ] && { echo "$DST already exists: pick another name" >&2; exit 2; }
 mkdir -p "$PARENT"; cp -R "$SRC" "$DST"; mkdir -p "$DST/renders" "$DST/review"
+# Packed installs keep files several styles share once in SKILL/shared/; example/.shared lists "<path in example><TAB><shared file>"
+if [ -f "$DST/.shared" ]; then
+  while IFS=$'\t' read -r rel name; do [ -n "$rel" ] || continue; mkdir -p "$(dirname "$DST/$rel")"; cp "$SKILL/shared/$name" "$DST/$rel"; done < "$DST/.shared"
+  rm -f "$DST/.shared"
+fi
 rm -f "$DST/data/narration.wav" "$DST/data/mix.wav"
 echo "$DST"
 echo "style: $STYLE. Read $SKILL/styles/$STYLE/STYLE.md, then rewrite script.json + src/shots.js"
