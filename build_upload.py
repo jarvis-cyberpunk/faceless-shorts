@@ -1,6 +1,7 @@
 """Pack the faceless-shorts skill into a zip that claude.ai accepts (max 200 files).
 
-  python build_upload.py [out.zip]        (default: E:/Youtube/Claude/projects/plugins/skill-builds/faceless-shorts.zip)
+  python build_upload.py [--staged] [out.zip]   (default: E:/Youtube/Claude/projects/plugins/skill-builds/faceless-shorts.zip)
+  --staged builds from the git index (what `git add` staged) instead of HEAD.
 
 Takes the COMMITTED skill (git HEAD, so unfinished work in the working tree is left out), except
 scripts/new_video.sh, which comes from the working tree when it differs (so a restore-logic fix ships at once).
@@ -8,19 +9,21 @@ Files that are byte-identical across styles (capture.mjs, timing.js, fonts, thre
 faceless-shorts/shared/, and each style's example gets a `.shared` list (path<TAB>shared name).
 scripts/new_video.sh copies them back when it creates a project, so every project is complete as before.
 """
-import hashlib, os, subprocess, sys, zipfile
+import hashlib, os, re, subprocess, sys, zipfile
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-OUT = sys.argv[1] if len(sys.argv) > 1 else 'E:/Youtube/Claude/projects/plugins/skill-builds/faceless-shorts.zip'
-LIMIT = 200
+ARGS = [a for a in sys.argv[1:] if a != '--staged']; STAGED = '--staged' in sys.argv[1:]
+OUT = ARGS[0] if ARGS else 'E:/Youtube/Claude/projects/plugins/skill-builds/faceless-shorts.zip'
+LIMIT, DESC_MAX = 200, 1024   # claude.ai upload limits: files in the zip, characters in SKILL.md's description
 
 def git(*a, binary=False):
     r = subprocess.run(['git', *a], cwd=ROOT, capture_output=True, check=True)
     return r.stdout if binary else r.stdout.decode('utf-8')
 
-paths = [p for p in git('ls-tree', '-r', '--name-only', 'HEAD', 'faceless-shorts').splitlines() if p]
-files = {p: git('show', f'HEAD:{p}', binary=True) for p in paths}
+if STAGED: paths = [p for p in git('ls-files', '--cached', 'faceless-shorts').splitlines() if p]
+else: paths = [p for p in git('ls-tree', '-r', '--name-only', 'HEAD', 'faceless-shorts').splitlines() if p]
+files = {p: git('show', f'{":" if STAGED else "HEAD:"}{p}', binary=True) for p in paths}
 nv = 'faceless-shorts/scripts/new_video.sh'
 with open(os.path.join(ROOT, nv), 'rb') as f: wt = f.read()
 if wt != files[nv]: files[nv] = wt; print('new_video.sh: using the working-tree version')
@@ -48,6 +51,8 @@ NOTE = ("\n(This install is packed: files several styles share are stored once i
 files[sk] = t.replace(anchor, anchor + NOTE, 1).encode('utf-8')
 for ex, lines in lists.items(): files[f'{ex}/.shared'] = ('\n'.join(sorted(lines)) + '\n').encode()
 
+desc = re.search(r'^description: (.*)$', files['faceless-shorts/SKILL.md'].decode('utf-8'), re.M).group(1)
+if len(desc) > DESC_MAX: sys.exit(f'SKILL.md description is {len(desc)} characters: shorten it to {DESC_MAX} or less')
 if len(files) > LIMIT: sys.exit(f'{len(files)} files: still over the {LIMIT}-file limit')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED) as z:   # files only, no directory entries
@@ -55,5 +60,5 @@ with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED) as z:   # files only, no di
         zi = zipfile.ZipInfo(p, (2026, 1, 1, 0, 0, 0)); zi.create_system = 3   # unix mode bits: scripts stay executable
         zi.external_attr = (0o755 if '/scripts/' in p and not p.endswith('.md') else 0o644) << 16
         z.writestr(zi, files[p], zipfile.ZIP_DEFLATED)
-print(f'{OUT}: {len(files)} files ({len(shared)} shared, {sum(len(v) for v in lists.values())} copies removed), '
+print(f'{OUT}: {len(files)} files, description {len(desc)} chars ({len(shared)} shared, {sum(len(v) for v in lists.values())} copies removed), '
       f'{os.path.getsize(OUT) / 1e6:.1f} MB, styles: {", ".join(sorted({p.split("/")[2] for p in files if p.startswith("faceless-shorts/styles/")}))}')
