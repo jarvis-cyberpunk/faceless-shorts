@@ -10,6 +10,7 @@ word-synced captions, animation, sound effects and music, rendered to MP4. No AI
 4. **Stick Story**: stick-figure survival steps. Example: *What if the power went out for 3 days?*
 5. **Paper Atlas**: history in cut paper and maps. Example: *How one bakery burned down London*.
 6. **Tall Tale 3D**: funny true stories, flat 2D cartoon people in a sunny 3D world. Example: *The girl who was mailed to grandma*.
+7. **Breakdown**: infographic explainers on graph-paper pages (condensed headlines, stamps, charts, dot people, highlighter subtitles) for myth-vs-fact and episode series; three themes (notebook, classic, purple-on-black midnight) and any accent colour. Example: *Where did 10,000 steps come from?*
 
 **How it works**
 script.json → Kokoro voice (local, free) → Whisper word timings (local, free) → shots drawn in code, each cut and caption
@@ -25,6 +26,7 @@ voice and Whisper models. Claude installs what's missing.
 **Install:** put this folder at `~/.claude/skills/faceless-shorts/`, then run `bash scripts/setup.sh` (prints "All set")
 and `bash scripts/selftest.sh` (prints "SELFTEST PASSED"). Start a new session and ask:
 "Make a Deep Dive 3D short: what happens if you crack your knuckles?"
+Projects go to `~/faceless-shorts/` by default; to keep them on another drive, set `FACELESS_PROJECTS` (Windows: `setx FACELESS_PROJECTS "E:\Videos\faceless-shorts"`).
 
 **Layout:** `SKILL.md` (what Claude follows) · `scripts/` (setup, selftest, new_video, voice, words, estimate) ·
 `styles/<style>/` (`style-sheet.png`, `STYLE.md`, `example/` = a complete project that renders as-is).

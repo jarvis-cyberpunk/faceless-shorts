@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Breakdown Shorts</title>
+<style>
+@font-face { font-family: 'Unbounded'; font-weight: 200 900; src: url('fonts/Unbounded.ttf') format('truetype'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 300 700; src: url('fonts/SpaceGrotesk.ttf') format('truetype'); }
+@font-face { font-family: 'Archivo Black'; font-weight: 400; src: url('fonts/ArchivoBlack.ttf') format('truetype'); }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 100 800; src: url('fonts/JetBrainsMono.ttf') format('truetype'); }
+@font-face { font-family: 'Anton'; font-weight: 400; src: url('fonts/Anton-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Plex Mono'; font-weight: 700; src: url('fonts/IBMPlexMono-Bold.ttf') format('truetype'); }
+@font-face { font-family: 'Inter'; font-weight: 900; src: url('fonts/Inter-Black.otf') format('opentype'); }
+@font-face { font-family: 'Plex Mono'; font-weight: 500; src: url('fonts/IBMPlexMono-Medium.ttf') format('truetype'); }
+html, body { margin: 0; background: #111; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; }
+canvas { display: block; height: 100vh; width: auto; max-width: 100vw; object-fit: contain; }
+body.capture canvas { height: auto; width: auto; }
+#play { position: fixed; font: 700 28px 'Plex Mono', monospace; padding: 18px 36px; border: 0; border-radius: 40px; background: #2F5BEA; color: #FFFFFF; cursor: pointer; }
+</style></head>
+<body>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<button id="play" hidden>▶ PLAY</button>
+<script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+<script type="module" src="src/main.js"></script>
+</body></html>

@@ -1,0 +1,91 @@
+{
+ "duration": 43.19,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Ten thousand steps a day.",
+   "start": 0.45,
+   "end": 1.873
+  },
+  {
+   "i": 1,
+   "text": "Everyone treats it like a doctor's rule,",
+   "start": 2.173,
+   "end": 4.433
+  },
+  {
+   "i": 2,
+   "text": "but where did that number actually come from?",
+   "start": 4.933,
+   "end": 7.146
+  },
+  {
+   "i": 3,
+   "text": "Not from a lab, but from a pedometer",
+   "start": 7.446,
+   "end": 9.722
+  },
+  {
+   "i": 4,
+   "text": "sold in Japan in nineteen sixty-five,",
+   "start": 9.722,
+   "end": 11.866
+  },
+  {
+   "i": 5,
+   "text": "called the manpo-kei, literally, the ten thousand step meter.",
+   "start": 12.546,
+   "end": 16.637
+  },
+  {
+   "i": 6,
+   "text": "Catchy number, great for sales.",
+   "start": 16.937,
+   "end": 18.891
+  },
+  {
+   "i": 7,
+   "text": "So what does the science actually say?",
+   "start": 19.191,
+   "end": 21.272
+  },
+  {
+   "i": 8,
+   "text": "A twenty twenty-two review pooled fifteen studies,",
+   "start": 21.572,
+   "end": 24.472
+  },
+  {
+   "i": 9,
+   "text": "and the benefit kept rising, then flattened out.",
+   "start": 24.862,
+   "end": 27.881
+  },
+  {
+   "i": 10,
+   "text": "Over sixty? It levels off around six to eight thousand steps.",
+   "start": 28.181,
+   "end": 32.261
+  },
+  {
+   "i": 11,
+   "text": "Under sixty? Around eight to ten thousand.",
+   "start": 32.561,
+   "end": 35.295
+  },
+  {
+   "i": 12,
+   "text": "So ten thousand isn't wrong. It's just marketing.",
+   "start": 35.595,
+   "end": 38.787
+  },
+  {
+   "i": 13,
+   "text": "The real rule? Every extra step counts.",
+   "start": 39.087,
+   "end": 41.79
+  }
+ ]
+}

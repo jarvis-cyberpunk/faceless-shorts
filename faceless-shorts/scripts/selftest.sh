@@ -1,15 +1,19 @@
 #!/bin/bash
 # Proves the pipeline on this computer (~2-4 min): voice + Whisper on a 2-line script, then every style's example:
 # voice -> words -> check -> cues -> mix -> contact sheet -> a 4 s clip with sound. Prints SELFTEST PASSED.
-#   bash selftest.sh              all styles
-#   bash selftest.sh --no-voice   skip Kokoro/Whisper (estimated timing), e.g. before setup.sh has finished
+#   bash selftest.sh                      all styles
+#   bash selftest.sh breakdown [...]      only the styles named (e.g. a style you just built)
+#   bash selftest.sh --no-voice [style]   skip Kokoro/Whisper (estimated timing), e.g. before setup.sh has finished
+# Test projects go to $FACELESS_PROJECTS/_selftest (default ~/faceless-shorts/_selftest).
 set -u
 SKILL="$(cd "$(dirname "$0")/.." && pwd)"; PY="$SKILL/scripts/py"
-T="$HOME/faceless-shorts/_selftest"; rm -rf "$T"; mkdir -p "$T"; LOG="$T/selftest.log"; : > "$LOG"
-VOICE=1; [ "${1:-}" = "--no-voice" ] && VOICE=0
+VOICE=1; ONLY=()
+for a in "$@"; do case "$a" in --no-voice) VOICE=0 ;; -*) echo "unknown option $a" >&2; exit 2 ;; *) [ -d "$SKILL/styles/$a" ] || { echo "no style '$a' (styles: $(ls "$SKILL/styles" | tr '\n' ' '))" >&2; exit 2; }; ONLY+=("$a") ;; esac; done
+T="${FACELESS_PROJECTS:-$HOME/faceless-shorts}/_selftest"; mkdir -p "$T"; LOG="$T/selftest.log"; : > "$LOG"
 fail=0; note() { printf '%-22s %s\n' "$1" "$2"; }
-for d in "$SKILL"/styles/*/; do
-  s=$(basename "$d"); P="$T/$s"; t1=$(date +%s)
+if [ ${#ONLY[@]} -gt 0 ]; then STYLES=("${ONLY[@]}"); else STYLES=(); for d in "$SKILL"/styles/*/; do STYLES+=("$(basename "$d")"); done; fi
+for s in "${STYLES[@]}"; do
+  P="$T/$s"; t1=$(date +%s); rm -rf "$P"
   bash "$SKILL/scripts/new_video.sh" "$s" "$s" --dir "$T" >> "$LOG" 2>&1 || { note "$s" "FAILED to create (see $LOG)"; fail=1; continue; }
   (
     cd "$P" || exit 1; echo "== $s"
