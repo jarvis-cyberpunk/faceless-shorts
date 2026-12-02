@@ -1,0 +1,67 @@
+{
+ "duration": 41.801,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In 1941, a Swiss engineer took his dog for a walk in the Alps.",
+   "start": 0.5,
+   "end": 5.645
+  },
+  {
+   "i": 1,
+   "text": "When they got home, both of them were covered in burrs.",
+   "start": 5.965,
+   "end": 9.072
+  },
+  {
+   "i": 2,
+   "text": "Most people would just pull them off. George put one under a microscope.",
+   "start": 9.392,
+   "end": 13.769
+  },
+  {
+   "i": 3,
+   "text": "He saw hundreds of tiny hooks, grabbing every loop they touched.",
+   "start": 14.089,
+   "end": 17.983
+  },
+  {
+   "i": 4,
+   "text": "And it clicked: hooks on one side, loops on the other!",
+   "start": 18.303,
+   "end": 21.31
+  },
+  {
+   "i": 5,
+   "text": "The weavers laughed at him. It took ten years to get it right.",
+   "start": 21.63,
+   "end": 25.121
+  },
+  {
+   "i": 6,
+   "text": "The answer was nylon, shaped under hot infrared light.",
+   "start": 25.441,
+   "end": 29.075
+  },
+  {
+   "i": 7,
+   "text": "He called it Velcro: velours and crochet, French for velvet and hook.",
+   "start": 29.395,
+   "end": 33.582
+  },
+  {
+   "i": 8,
+   "text": "Today it's on shoes, jackets, and even NASA space missions.",
+   "start": 33.902,
+   "end": 37.609
+  },
+  {
+   "i": 9,
+   "text": "All from one muddy dog walk.",
+   "start": 37.929,
+   "end": 39.881
+  }
+ ]
+}
