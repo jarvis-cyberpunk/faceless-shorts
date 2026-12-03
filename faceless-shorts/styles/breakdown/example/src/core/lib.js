@@ -4,7 +4,7 @@ export const W = 1080, H = 1920, FPS = 30;
 export let ctx = null;
 export function setCtx(c) { ctx = c; }
 
-// THEMES. script.json "theme": "notebook" (default) | "classic", and optional "accent": "#hex" to recolour either one.
+// THEMES. script.json "theme": "midnight" (default) | "notebook" | "classic", and optional "accent": "#hex" to recolour either one.
 // Each theme = a palette (two grounds, ONE accent, a quiet second tone `tan`, a `sun` colour for warm icons) + how the
 // page, people, subtitles and header look. Only the active palette (plus its derived shades) appears on screen.
 export const THEMES = {
@@ -55,7 +55,7 @@ const shade = (hex, k) => {                                  // k < 0 darker, k 
   return '#' + ch.map((v) => v.toString(16).padStart(2, '0')).join('');
 };
 /** called once by main.js from script.json, before any shot is built */
-export function setTheme(name = 'notebook', accent = null, opts = {}) {
+export function setTheme(name = 'midnight', accent = null, opts = {}) {
   const th = name === 'midnight' ? { ...THEMES.midnight, ...midnight(opts) } : THEMES[name]; if (!th) throw new Error(`unknown theme "${name}" (themes: ${Object.keys(THEMES).join(', ')})`);
   for (const k of ['headScale', 'grounds', 'glow', 'headF', 'headW', 'monoF', 'sansF', 'sansW', 'allDark']) delete TH[k];
   Object.assign(TH, { name, ...th }); if (opts.people) TH.people = opts.people;   // themeOptions.people: dot | mo | pawn, any theme

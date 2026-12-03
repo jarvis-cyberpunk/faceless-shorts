@@ -38,7 +38,7 @@ function draw(t) {
 (async () => {
   try {
     const script = await (await fetch('script.json', { cache: 'no-store' })).json();
-    setTheme(script.theme || 'notebook', script.accent || null, script.themeOptions || {});
+    setTheme(script.theme || 'midnight', script.accent || null, script.themeOptions || {});
     await Promise.all([document.fonts.load(head(100)), document.fonts.load(mono(40, 700)), document.fonts.load(mono(40, 500)), document.fonts.load(sans(40))]);
     await loadTiming();
     buildCaptions(script);

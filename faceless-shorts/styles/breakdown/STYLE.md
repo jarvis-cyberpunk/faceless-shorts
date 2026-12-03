@@ -6,9 +6,9 @@ report cards and bar charts, and little characters. Three **themes** share one e
 
 | theme | look | sheet |
 |---|---|---|
-| `notebook` **(default)** | graph paper `#F4F2EC` / navy `#141B2D`, **cobalt** `#2F5BEA` accent, **dot people** (round body, stick limbs), **highlighter** subtitles, **folder-tab + sticky-note** header | `style-sheet.png` |
+| `notebook` | graph paper `#F4F2EC` / navy `#141B2D`, **cobalt** `#2F5BEA` accent, **dot people** (round body, stick limbs), **highlighter** subtitles, **folder-tab + sticky-note** header | `style-sheet.png` |
 | `classic` | plain cream `#ECE3D0` / black `#1B1916`, orange `#EA4A1E` accent, **Mo & Mia** mascots (bean bodies; Mo: bowler hat + handlebar mustache, Mia: hair bun + accent bow), mono subtitle box, thin-rule header | `style-sheet-classic.png` |
-| `midnight` | purple on black: near-black `#0E0B14` / deep plum `#24133D`, **violet** `#8B5CF6` accent (lilac `#A98BFF` on plum), **hot-pink** `#FF5FA2` stamps, dot grid, dot people, **Unbounded + Space Grotesk**, violet **pill** subtitles (key word on a white chip), pill header | `style-sheet-midnight.png` |
+| `midnight` **(default)** | purple on black: near-black `#0E0B14` / deep plum `#24133D`, **violet** `#8B5CF6` accent (lilac `#A98BFF` on plum), **hot-pink** `#FF5FA2` stamps, dot grid, dot people, **Unbounded + Space Grotesk**, violet **pill** subtitles (key word on a white chip), pill header | `style-sheet-midnight.png` |
 
 **`midnight` options** (`script.json` `"themeOptions"`, all optional; the defaults are the look above):
 `font`: `"A"` Unbounded + Space Grotesk (default) · `"B"` Archivo Black + JetBrains Mono ·
@@ -21,10 +21,10 @@ Wide fonts are drawn smaller automatically (`headScale`), so the same headline s
 without changing anything else.
 
 Recolour any theme with `"accent": "#12A150"` (the darker / lighter / on-ink shades are derived). Default to
-`notebook`: it's this channel's own look. `classic` sits close to an existing editorial-astrology channel's look, so use
+`midnight`: it's this channel's own look (`notebook` is the light alternative). `classic` sits close to an existing editorial-astrology channel's look, so use
 it only when the user asks for it. Pick an accent with enough contrast on both grounds (mid-dark saturated colours
 like cobalt, green #12A150, magenta #C2185B, teal #00897B, purple #6A3DE8; not yellow or pastel).
-Example to study and copy: `example/` = **WHERE DID 10,000 STEPS COME FROM?** (43 s, 13 shots, notebook theme).
+Example to study and copy: `example/` = **WHERE DID 10,000 STEPS COME FROM?** (43 s, 13 shots, midnight theme; set `"theme": "notebook"` to see the light look).
 Best for: myths vs facts, "the real reason X", numbers / rules / systems explained (health guidelines, money, astrology
 systems, sports rules, how scores or rankings work), and any channel that runs as numbered episodes.
 

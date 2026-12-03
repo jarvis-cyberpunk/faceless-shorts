@@ -10,7 +10,7 @@ word-synced captions, animation, sound effects and music, rendered to MP4. No AI
 4. **Stick Story**: stick-figure survival steps. Example: *What if the power went out for 3 days?*
 5. **Paper Atlas**: history in cut paper and maps. Example: *How one bakery burned down London*.
 6. **Tall Tale 3D**: funny true stories, flat 2D cartoon people in a sunny 3D world. Example: *The girl who was mailed to grandma*.
-7. **Breakdown**: infographic explainers on graph-paper pages (condensed headlines, stamps, charts, dot people, highlighter subtitles) for myth-vs-fact and episode series; three themes (notebook, classic, purple-on-black midnight) and any accent colour. Example: *Where did 10,000 steps come from?*
+7. **Breakdown**: infographic explainers on graph-paper pages (condensed headlines, stamps, charts, dot people, highlighter subtitles) for myth-vs-fact and episode series; three themes (purple-on-black midnight by default, notebook, classic) and any accent colour. Example: *Where did 10,000 steps come from?*
 8. **Comic**: true stories as narrated comic-book pages: halftone panels that slam in, caption boxes, balloons and ZOOM! / AHA! sound words, with characters acting it out. Example: *The dog walk that invented Velcro*.
 
 **How it works**

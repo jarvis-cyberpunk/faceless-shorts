@@ -19,7 +19,7 @@ if the user keeps their videos on another drive, set the `FACELESS_PROJECTS` env
 | **Stick Story** `stick-story` | "What would you do if…?" survival steps: stick people with acting eyes, flat rooms day/night, gold step cards | 30-45 s · 9:16 |
 | **Paper Atlas** `paper-atlas` | history in cut paper: parchment maps, crimson routes, gold date ribbons, period figures | 30-45 s · 9:16 |
 | **Tall Tale 3D** `tall-tale` | funny true stories: flat 2D cartoon people (big round heads, ink outlines) acting in a sunny 3D small-town world, camera always moving, one-word captions | 40-60 s · 9:16 |
-| **Breakdown** `breakdown` | infographic explainer as a page of notes: graph paper / navy pages, tall condensed headlines with one accent line, cards, rubber stamps, bar charts and report cards, dot people, highlighter subtitles, an episode tab. Themes `notebook` (default) · `classic` · `midnight` (purple on black, pill subtitles), any accent colour | 30-50 s · 9:16 |
+| **Breakdown** `breakdown` | infographic explainer as a page of notes: graph paper / navy pages, tall condensed headlines with one accent line, cards, rubber stamps, bar charts and report cards, dot people, highlighter subtitles, an episode tab. Themes `midnight` (default: purple on black, pill subtitles) · `notebook` · `classic`, any accent colour | 30-50 s · 9:16 |
 | **Comic** `comic` | a true story as a printed comic page: ink outlines, halftone dots, panels that slam in on their words, a camera gliding panel to panel, yellow caption-box subtitles, balloons, ZOOM! / AHA! sound words, characters who act it out. Themes `golden` (default) · `noir` | 35-50 s · 9:16 |
 
 Which style: body / health / science "what happens if" → **Deep Dive 3D** (or **Inside Out** for a lighter, faster 2D
