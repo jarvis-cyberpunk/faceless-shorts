@@ -12,6 +12,7 @@ word-synced captions, animation, sound effects and music, rendered to MP4. No AI
 6. **Tall Tale 3D**: funny true stories, flat 2D cartoon people in a sunny 3D world. Example: *The girl who was mailed to grandma*.
 7. **Breakdown**: infographic explainers on graph-paper pages (condensed headlines, stamps, charts, dot people, highlighter subtitles) for myth-vs-fact and episode series; three themes (purple-on-black midnight by default, notebook, classic) and any accent colour. Example: *Where did 10,000 steps come from?*
 8. **Comic**: true stories as narrated comic-book pages: halftone panels that slam in, caption boxes, balloons and ZOOM! / AHA! sound words, with characters acting it out. Example: *The dog walk that invented Velcro*.
+9. **Pixel Art**: true stories played as a retro video game: pixel sprites in a scrolling synthwave world, an RPG dialog box typing the narration, +1 popups, ITEM GET! and GAME CLEAR! screens; a 4-green handheld theme too. Example: *The dog walk that invented Velcro*.
 
 **How it works**
 script.json → Kokoro voice (local, free) → Whisper word timings (local, free) → shots drawn in code, each cut and caption
