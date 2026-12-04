@@ -21,7 +21,7 @@ if the user keeps their videos on another drive, set the `FACELESS_PROJECTS` env
 | **Tall Tale 3D** `tall-tale` | funny true stories: flat 2D cartoon people (big round heads, ink outlines) acting in a sunny 3D small-town world, camera always moving, one-word captions | 40-60 s · 9:16 |
 | **Breakdown** `breakdown` | infographic explainer as a page of notes: graph paper / navy pages, tall condensed headlines with one accent line, cards, rubber stamps, bar charts and report cards, dot people, highlighter subtitles, an episode tab. Themes `midnight` (default: purple on black, pill subtitles) · `notebook` · `classic`, any accent colour | 30-50 s · 9:16 |
 | **Comic** `comic` | a true story as a printed comic page: ink outlines, halftone dots, panels that slam in on their words, a camera gliding panel to panel, yellow caption-box subtitles, balloons, ZOOM! / AHA! sound words, characters who act it out. Themes `golden` (default) · `noir` | 35-50 s · 9:16 |
-| **Pixel Art** `pixel` | a true story played as an 8-bit video game: chunky outlined sprites, a scrolling synthwave world, an RPG dialog box that types the narration, HUD counters and +1 popups, iris / dither transitions, ITEM GET!, LOADING and INVENTORY screens, GAME CLEAR! Themes `synthwave` (default) · `gameboy` | 35-50 s · 9:16 |
+| **Pixel Art** `pixel` | a true story played as a video game, in pixels: an RPG dialog box that types the narration, a player card, HUD counters, +1 popups, NEW QUEST! / ITEM GET! / GAME CLEAR! screens. Looks `diorama` (default: a 3D room of pixel-textured blocks with sprite people and an orbiting camera) · `sidescroll` (a sharp 2D side view that pans) · `retro` (8-bit synthwave world, themes `synthwave` · `gameboy`) | 35-50 s · 9:16 |
 | **Anime** `anime` | a heartfelt true story as a TV-anime short: cel-shaded people and animals (one hard shadow, a rim of light), painted skies with big clouds, golden hour / rain / snow / cherry petals, bloom and lens flare, a title card, place cards, an eye shot, emotion marks, a season montage with a rolling year, fansub captions. Themes `tv` (default) · `film` (a warm, grainy memory) | 35-50 s · 9:16 |
 
 Which style: body / health / science "what happens if" → **Deep Dive 3D** (or **Inside Out** for a lighter, faster 2D
@@ -42,6 +42,8 @@ Ask only what's unknown, all at once: topic (or "you pick 3 ideas"), a link to a
 length (default ~30 s), voice (`SKILL/scripts/py SKILL/scripts/voice.py --list`; default `am_michael`), voiceover mode:
 **AI voice** (default) · **their own recording** (they record after seeing the script; `words.py --audio`) ·
 **captions-only** (no voice yet; `estimate.py`), music (built-in bed · none · their own royalty-free file), end line / handle.
+If the chosen style has looks or themes, ask that as one quick multiple-choice question in the same message, default
+first: **Pixel Art** → `diorama` 3D (default) · `sidescroll` 2D · `retro`; **Breakdown** → `midnight` (default) · `notebook` · `classic`.
 "Just go" = the defaults.
 
 ## 2. The plan (ONE screen, then wait)
@@ -59,7 +61,8 @@ Original writing only: take a format you like, never another creator's script or
 reliable source (list them in `script.json` "sources"). Health topics: accurate, no gore, no scary misinformation.
 
 ## 3. Build
-1. `bash SKILL/scripts/new_video.sh <style> <short-name>` copies the example into `$FACELESS_PROJECTS/<short-name>/`.
+1. `bash SKILL/scripts/new_video.sh <style> <short-name> [--look <look>]` copies the example into `$FACELESS_PROJECTS/<short-name>/`
+   (`--look` for a style with several looks, e.g. `pixel ... --look sidescroll`).
 2. Write `script.json` (lines + caps + gaps; see STYLE.md).
 3. Timing: `SKILL/scripts/py SKILL/scripts/voice.py <proj>` then `SKILL/scripts/py SKILL/scripts/words.py <proj>`
    (own recording: `words.py <proj> --audio their.m4a`; captions-only: `estimate.py <proj>`).

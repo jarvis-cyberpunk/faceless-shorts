@@ -28,11 +28,11 @@ nv = 'faceless-shorts/scripts/new_video.sh'
 with open(os.path.join(ROOT, nv), 'rb') as f: wt = f.read()
 if wt != files[nv]: files[nv] = wt; print('new_video.sh: using the working-tree version')
 
-# group identical files that live inside styles/<style>/example/
+# group identical files that live inside styles/<style>/example*/ (example, example-<look>)
 groups = defaultdict(list)
 for p, b in files.items():
     parts = p.split('/')
-    if len(parts) > 4 and parts[1] == 'styles' and parts[3] == 'example': groups[hashlib.sha1(b).hexdigest()].append(p)
+    if len(parts) > 4 and parts[1] == 'styles' and (parts[3] == 'example' or parts[3].startswith('example-')): groups[hashlib.sha1(b).hexdigest()].append(p)
 shared, lists = {}, defaultdict(list)
 for h, ps in groups.items():
     if len(ps) < 2: continue
@@ -46,7 +46,7 @@ files.update(shared)
 sk = 'faceless-shorts/SKILL.md'; anchor = "**Read the style's STYLE.md in full before planning.**"
 t = files[sk].decode('utf-8'); assert anchor in t, 'SKILL.md anchor moved'
 NOTE = ("\n(This install is packed: files several styles share are stored once in `shared/`, and each\n"
-        "`styles/<style>/example/.shared` lists `path<TAB>shared file`. `new_video.sh` puts them back, so a new project is always\n"
+        "`styles/<style>/example*/.shared` lists `path<TAB>shared file`. `new_video.sh` puts them back, so a new project is always\n"
         "complete: read engine code from the project it made, or look a missing example file up in `.shared`.)")
 files[sk] = t.replace(anchor, anchor + NOTE, 1).encode('utf-8')
 for ex, lines in lists.items(): files[f'{ex}/.shared'] = ('\n'.join(sorted(lines)) + '\n').encode()

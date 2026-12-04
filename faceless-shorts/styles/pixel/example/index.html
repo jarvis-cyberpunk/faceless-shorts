@@ -1,16 +1,13 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>Pixel Art</title>
+<html><head><meta charset="utf-8"><title>Pixel test</title>
 <style>
 @font-face { font-family: 'PS2P'; src: url('fonts/PressStart2P.ttf') format('truetype'); }
-html, body { margin: 0; background: #111; height: 100%; }
-body { display: flex; align-items: center; justify-content: center; }
+html, body { margin: 0; background: #111; }
 canvas { display: block; height: 100vh; width: auto; }
 body.capture canvas { height: auto; }
-#play { position: fixed; font: 24px 'PS2P', monospace; padding: 18px 30px; border: 4px solid #fff; background: #06030f; color: #ffe14d; cursor: pointer; }
 </style></head>
-<body>
-<canvas id="cv" width="1080" height="1920"></canvas>
-<button id="play" hidden>PRESS START</button>
+<body><canvas id="cv" width="1080" height="1920"></canvas>
 <script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
 <script type="module" src="src/main.js"></script>
 </body></html>
