@@ -13,6 +13,7 @@ word-synced captions, animation, sound effects and music, rendered to MP4. No AI
 7. **Breakdown**: infographic explainers on graph-paper pages (condensed headlines, stamps, charts, dot people, highlighter subtitles) for myth-vs-fact and episode series; three themes (purple-on-black midnight by default, notebook, classic) and any accent colour. Example: *Where did 10,000 steps come from?*
 8. **Comic**: true stories as narrated comic-book pages: halftone panels that slam in, caption boxes, balloons and ZOOM! / AHA! sound words, with characters acting it out. Example: *The dog walk that invented Velcro*.
 9. **Pixel Art**: true stories played as a retro video game: pixel sprites in a scrolling synthwave world, an RPG dialog box typing the narration, +1 popups, ITEM GET! and GAME CLEAR! screens; a 4-green handheld theme too. Example: *The dog walk that invented Velcro*.
+10. **Anime**: heartfelt true stories as a TV-anime short: cel-shaded people and animals, painted skies, golden hour, rain, snow and cherry petals, title and place cards, an eye shot and a season montage; a warm grainy `film` theme too. Example: *The dog who waited* (Hachiko).
 
 **How it works**
 script.json → Kokoro voice (local, free) → Whisper word timings (local, free) → shots drawn in code, each cut and caption
@@ -33,6 +34,6 @@ Projects go to `~/faceless-shorts/` by default; to keep them on another drive, s
 **Layout:** `SKILL.md` (what Claude follows) · `scripts/` (setup, selftest, new_video, voice, words, estimate) ·
 `styles/<style>/` (`style-sheet.png`, `STYLE.md`, `example/` = a complete project that renders as-is).
 
-**Licenses:** the code, stories, drawings and sound are original and free to use in your videos. Inter font: SIL Open Font
+**Licenses:** the code, stories, drawings and sound are original and free to use in your videos. Inter and Fredoka fonts: SIL Open Font
 License 1.1. Installed on first use: Kokoro-82M (Apache-2.0) via kokoro-onnx (MIT), faster-whisper + Whisper small.en (MIT),
 numpy, scipy.

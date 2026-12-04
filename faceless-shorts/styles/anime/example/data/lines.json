@@ -1,0 +1,73 @@
+{
+ "duration": 45.634,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In nineteen twenty-four, a professor in Tokyo took home a little puppy named Hachi.",
+   "start": 0.6,
+   "end": 5.342
+  },
+  {
+   "i": 1,
+   "text": "Every evening, Hachi trotted down to Shibuya Station,",
+   "start": 5.682,
+   "end": 9.022
+  },
+  {
+   "i": 2,
+   "text": "and waited at the gate until the professor's train came in.",
+   "start": 9.482,
+   "end": 12.323
+  },
+  {
+   "i": 3,
+   "text": "But one day in May, nineteen twenty-five, the professor didn't come home.",
+   "start": 12.663,
+   "end": 16.832
+  },
+  {
+   "i": 4,
+   "text": "He had died suddenly, at work.",
+   "start": 17.172,
+   "end": 18.976
+  },
+  {
+   "i": 5,
+   "text": "Hachi didn't know. So the next evening, he went back to wait.",
+   "start": 19.316,
+   "end": 22.834
+  },
+  {
+   "i": 6,
+   "text": "And the next. Through rain, and snow, and cherry blossoms, for almost ten years.",
+   "start": 23.174,
+   "end": 27.922
+  },
+  {
+   "i": 7,
+   "text": "Commuters began bringing him food, and a newspaper told his story.",
+   "start": 28.262,
+   "end": 32.126
+  },
+  {
+   "i": 8,
+   "text": "In nineteen thirty-four, they put up a bronze statue of Hachi, and he was there to see it.",
+   "start": 32.466,
+   "end": 37.412
+  },
+  {
+   "i": 9,
+   "text": "Today, it's one of the most famous meeting spots in Tokyo.",
+   "start": 37.752,
+   "end": 41.018
+  },
+  {
+   "i": 10,
+   "text": "Because some friends are worth waiting for.",
+   "start": 41.358,
+   "end": 43.294
+  }
+ ]
+}

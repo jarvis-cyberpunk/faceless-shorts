@@ -1,0 +1,28 @@
+{
+  "title": "The Dog Who Waited",
+  "theme": "tv",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.6,
+  "outro": 2.0,
+  "gap": 0.34,
+  "music": "piano",
+  "sources": [
+    "Encyclopaedia Britannica, 'Hachiko' (Akita dog of Professor Hidesaburo Ueno of Tokyo Imperial University; met him at Shibuya Station each evening; Ueno died at work in May 1925; Hachiko returned to the station daily for nearly ten years; died March 1935)",
+    "Shibuya City, 'Hachiko' visitor information (the bronze statue at Shibuya Station unveiled in April 1934 with Hachiko present; melted down for metal in the Second World War and recast in 1948; today the best-known meeting place in Shibuya)",
+    "Asahi Shimbun, 1932 article by Hirokichi Saito that made Hachiko's story famous across Japan (as cited by Britannica)"
+  ],
+  "lines": [
+    { "text": "In nineteen twenty-four, a professor in Tokyo took home a little puppy named Hachi.", "caps": "In *1924, | a *professor | in *Tokyo | took *home | a little *puppy | named *Hachi." },
+    { "text": "Every evening, Hachi trotted down to Shibuya Station,", "caps": "Every *evening, | Hachi *trotted down | to *Shibuya Station," },
+    { "text": "and waited at the gate until the professor's train came in.", "caps": "and *waited | at the *gate | until the *train | came *in." },
+    { "text": "But one day in May, nineteen twenty-five, the professor didn't come home.", "caps": "But one *day | in *May 1925, | the *professor | didn't *come home." },
+    { "text": "He had died suddenly, at *work.", "caps": "He had *died | *suddenly, | at work." },
+    { "text": "Hachi didn't know. So the next evening, he went back to wait.", "caps": "Hachi didn't *know. | So the next *evening, | he went *back | to *wait." },
+    { "text": "And the next. Through rain, and snow, and cherry blossoms, for almost ten years.", "caps": "And the *next. | Through *rain, | and *snow, | and cherry *blossoms, | for *almost | *ten years." },
+    { "text": "Commuters began bringing him food, and a newspaper told his *story.", "caps": "*Commuters began | bringing him *food, | and a *newspaper | told his story." },
+    { "text": "In nineteen thirty-four, they put up a bronze statue of Hachi, and he was there to *see it.", "caps": "In *1934, | they put *up | a bronze *statue | of *Hachi, | and he was *there | to see it." },
+    { "text": "Today, it's one of the most famous meeting spots in *Tokyo.", "caps": "*Today, | it's *one of | the most *famous | *meeting spots | in Tokyo." },
+    { "text": "Because some friends are worth waiting for.", "caps": "Because some *friends | are *worth | *waiting for." }
+  ]
+}
