@@ -14,6 +14,7 @@ word-synced captions, animation, sound effects and music, rendered to MP4. No AI
 8. **Comic**: true stories as narrated comic-book pages: halftone panels that slam in, caption boxes, balloons and ZOOM! / AHA! sound words, with characters acting it out. Example: *The dog walk that invented Velcro*.
 9. **Pixel Art**: true stories played as a video game in pixels, with an RPG dialog box typing the narration, +1 popups, ITEM GET! and GAME CLEAR! screens. Three looks: a 3D pixel diorama with a moving camera (default), a sharp 2D side view, or a retro 8-bit synthwave world (plus a 4-green handheld theme). Examples: *The candy bar that invented the microwave* (diorama / side view), *The dog walk that invented Velcro* (retro).
 10. **Anime**: heartfelt true stories as a TV-anime short: cel-shaded people and animals, painted skies, golden hour, rain, snow and cherry petals, title and place cards, an eye shot and a season montage; a warm grainy `film` theme too. Example: *The dog who waited* (Hachiko).
+11. **Blueprint**: how things work, drawn as an engineering drawing that plots itself line by line: section cuts, callouts, moving gauges, stamps, and a pull-back to the whole sheet. Five themes: classic white-on-blue, whiteprint, patent, night CAD and neon. Example: *Why does a pressure cooker whistle?*
 
 **How it works**
 script.json → Kokoro voice (local, free) → Whisper word timings (local, free) → shots drawn in code, each cut and caption
