@@ -36,13 +36,13 @@ function draw(t) {
   } else render(j, camAt(t));
   drawCaption(t);
   const fade = Math.min(clamp(t / 0.2), clamp((T.dur - t) / 0.35));
-  if (fade < 1) { ctx.fillStyle = P.ink; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+  if (fade < 1) { ctx.fillStyle = P.fade || P.ink; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
 }
 
 (async () => {
   try {
     const script = await (await fetch('script.json', { cache: 'no-store' })).json();
-    setTheme(script.theme || 'golden', script.themeOptions || {});
+    setTheme(new URLSearchParams(location.search).get('theme') || script.theme || 'golden', script.themeOptions || {});   // ?theme= overrides, for comparing
     await Promise.all([document.fonts.load('40px Bangers'), document.fonts.load('700 40px "Comic Neue"')]);
     await loadTiming();
     buildCaptions(script);

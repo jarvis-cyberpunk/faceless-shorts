@@ -11,6 +11,8 @@ in your stomach," / "where acid gets to work on it."). Lines are grouped into wh
 spoken in ONE pass, so the intonation flows naturally; then every cut inside a sentence is found in the audio (snapped
 to the nearest pause, else placed by length). "gap" (on a sentence's last line) = the pause after that sentence.
 Write numbers the way they're SAID. Then run words.py for the word timings.
+Names said wrong ("Ganesha" as GAYN-shuh)? "pronounce": { "Ganesha": "ɡənˈeɪʃə" } swaps in IPA sounds only for the voice; the
+captions keep the spelling. See what Kokoro hears: k.tokenizer.phonemize("Ganesha", "en-us").
 """
 import argparse, json, os, re, sys, urllib.request
 from pathlib import Path
@@ -77,7 +79,14 @@ def main():
     voice = a.voice or S.get('voice', 'am_michael'); speed = a.speed or S.get('speed', 1.0)
     k = Kokoro(str(KDIR / 'kokoro-v1.0.onnx'), str(KDIR / 'voices-v1.0.bin'))
     lang = S.get('lang') or {'b': 'en-gb', 'h': 'hi'}.get(voice[0], 'en-us')   # Hindi voices: hf_alpha hf_beta hm_omega hm_psi
-    say = lambda text: trim(np.asarray(k.create(text, voice=voice, speed=speed, lang=lang)[0], dtype=np.float64))
+    pron = S.get('pronounce') or {}                                                   # { "Parvati": "pˈɑːɹvəti" }: names said right
+    def say(text):
+        if not pron: return trim(np.asarray(k.create(text, voice=voice, speed=speed, lang=lang)[0], dtype=np.float64))
+        ph = k.tokenizer.phonemize(text, lang)
+        for word, target in pron.items():                                             # swap the word's sounds inside the sentence
+            src = k.tokenizer.phonemize(word, lang).strip()
+            if src and src in ph: ph = ph.replace(src, target)
+        return trim(np.asarray(k.create(ph, voice=voice, speed=speed, lang=lang, is_phonemes=True)[0], dtype=np.float64))
     # group the lines into whole sentences (a line ending in . ? ! closes one; "break": true forces a close)
     groups, cur = [], []
     for i, ln in enumerate(S['lines']):

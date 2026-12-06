@@ -1,0 +1,76 @@
+{
+  "title": "How Ganesha Got His Elephant Head",
+  "theme": "tholu",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 2.2,
+  "gap": 0.32,
+  "music": "bed",
+  "pronounce": {
+    "Parvati": "pˈɑːɹvəti",
+    "Kailash": "kaɪlˈɑːʃ",
+    "Ganapati": "ɡˈʌnəpəti",
+    "Ganesha": "ɡənˈeɪʃə",
+    "Shiva": "ʃˈɪvə"
+  },
+  "sources": [
+    "Shiva Purana, Rudra Samhita, Kumara Khanda, chapters 13-18: Parvati shapes a son from the paste (ubtan) of her body to guard her door while she bathes; he stops Shiva, who strikes off his head; Parvati's grief and anger; Shiva sends his ganas north for the head of the first creature they meet, an elephant; the boy is revived, made leader of the ganas (Ganapati) and granted worship before all other gods",
+    "Encyclopaedia Britannica, 'Ganesha' (the elephant head, Ganapati as lord of the ganas, worshipped first at the start of rites and undertakings)",
+    "Popular retellings (Amar Chitra Katha 'Ganesha'; the turmeric paste and the north-facing elephant are the common household telling)"
+  ],
+  "lines": [
+    {
+      "text": "Long ago, on Mount Kailash, the goddess Parvati wanted to take a bath.",
+      "caps": "Long ago, on Mount *Kailash, the goddess *Parvati wanted to take a bath."
+    },
+    {
+      "text": "But there was no one to guard her door.",
+      "caps": "But there was *no one to guard her *door."
+    },
+    {
+      "text": "So, from turmeric paste, she shaped a little boy, and breathed life into him.",
+      "caps": "So, from *turmeric paste, she shaped a little *boy, and breathed *life into him."
+    },
+    {
+      "text": "You are my son, she said. Let no one through this door.",
+      "caps": "You are my *son, she said. Let no one through this *door."
+    },
+    {
+      "text": "Soon, a tall stranger arrived. It was Shiva, coming home.",
+      "caps": "Soon, a *tall stranger arrived. It was *Shiva, coming home."
+    },
+    {
+      "text": "The boy raised his staff. Stop! No one goes inside.",
+      "caps": "The boy raised his *staff. *Stop! No one goes inside."
+    },
+    {
+      "text": "Shiva had never seen this child. In his anger, his trident flashed, and the boy's head flew away.",
+      "caps": "Shiva had never seen this child. In his *anger, his *trident flashed, and the boy's head flew *away."
+    },
+    {
+      "text": "Parvati ran out, and her cry shook all three worlds.",
+      "caps": "Parvati ran out, and her *cry shook all three *worlds."
+    },
+    {
+      "text": "To make it right, Shiva sent his helpers north, to find the first creature they met.",
+      "caps": "To make it *right, Shiva sent his helpers *north, to find the first creature they met."
+    },
+    {
+      "text": "It was a great elephant.",
+      "caps": "It was a great *elephant."
+    },
+    {
+      "text": "Shiva gave the boy the elephant's head, and he opened his eyes again.",
+      "caps": "Shiva gave the boy the *elephant's head, and he opened his *eyes again."
+    },
+    {
+      "text": "Shiva named him Ganapati, the leader of his helpers, and blessed him to be worshipped first, before every other god.",
+      "caps": "Shiva named him *Ganapati, the leader of his helpers, and blessed him to be worshipped *first, before every other god."
+    },
+    {
+      "text": "That's why, even today, every new beginning starts with Ganesha.",
+      "caps": "That's why, even today, every new *beginning starts with *Ganesha."
+    }
+  ]
+}

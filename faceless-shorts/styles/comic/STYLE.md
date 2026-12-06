@@ -5,13 +5,30 @@ SLAM in on their words, a camera that glides from panel to panel, yellow narrati
 thought balloons, and big SFX lettering (**ZOOM! AHA! POP!**) on the sound effects. The characters act it out
 (walk, reach, pluck, jump, laugh). All code: canvas 2D, our own characters, OFL fonts (Bangers, Comic Neue).
 
-| theme | look | sheet |
-|---|---|---|
-| `golden` **(default)** | cream page `#FFF8E8`, ink `#161214`, red `#E0362C`, yellow `#F7C531`, teal `#2A8C8C`, blue `#2F6FB5`, brick `#B5523B`, yellow caption boxes, halftone dots | `style-sheet.png` |
-| `noir` | black and white with greys, red `#D7262E` the only colour (key words, SFX, ties), white caption boxes | (same layout) |
+Ten **themes** share one engine (`script.json` `"theme"`); each is a palette plus a print finish (`THEMES[name].fx`).
+`style-sheet.png` shows the default; `themes.png` shows all ten on the same panels.
 
-`script.json` `"theme": "golden" | "noir"`, `"themeOptions": { "ink": "heavy" }` swaps the halftone dots for
-line hatching and thicker outlines (default `"dots"`).
+| theme | look | best for |
+|---|---|---|
+| `golden` **(default)** | 1950s print: cream page, red `#E0362C`, yellow `#F7C531`, teal, blue, halftone dots, yellow caption boxes | inventions, discoveries, feel-good heroes |
+| `noir` | black and white with greys, red `#D7262E` the only colour, white caption boxes | crime, spies, mysteries, dark history |
+| `pop` | pop-art: big Ben-Day dots, hard primaries, a dotted pink page, thicker lines | viral "wait, what?" facts, brands, pop culture |
+| `pulp` | 1940s pulp: yellowed aged paper, faded orange and teal, colour a little **off-register** | explorers, wars, daring escapes, adventure |
+| `sunday` | Sunday newspaper strip: grey newsprint, soft faded colours, fine dots, white caption boxes | gentle, funny everyday stories, kids, animals |
+| `clear` | European clear line: flat colours, even thin lines, **cel shadows, no dots** | travel, calm history, science biographies |
+| `manga` | black and white, grey **screentone**, one pink-red accent | fast, dramatic stories, sport, rivalry, Japan |
+| `katha` | Indian classic comic: warm saturated colours, saffron and deep red, an **ornate panel border** | Indian history, mythology, freedom fighters, Indian heroes |
+| `neon` | dark page, a cyan **glow** on every outline, magenta panel shadows, a purple night sky, dark caption boxes | sci-fi, tech, hackers, space, the future |
+| `sepia` | one brown tone on cream, aged paper | very old history, 1800s inventions, "150 years ago" |
+
+**Ask the theme at intake** as one quick multiple-choice question: put the theme that fits the story first (by the
+"best for" column) marked recommended, then two or three others; if the user skips it, use the recommended one.
+Compare without editing: `QS="&theme=katha" node tools/capture.mjs frames review/f "9,20"` (`?theme=` overrides).
+`"themeOptions": { "ink": "heavy" }` (any theme) swaps the dots for line hatching and thicker outlines.
+New theme = a palette + `fx` in `THEMES` (`comic.js`): `sp`/`r` dot size, `shadeMode` `'dots' | 'cel' | 'tone'`,
+`misreg` px, `paper` `'dots' | 'news' | 'aged' | 'clean' | 'dark'`, `pageDot`, `glow` + `glowCol`, `frame` `'ornate'`,
+`lw`; optional `shadow` (panel shadow), `capInk` (caption text), `fade`. Keep `ink` dark: it is also the text colour
+in balloons. Defaults reproduce `golden` exactly.
 Example to study and copy: `example/` = **THE DOG WALK THAT INVENTED VELCRO** (42 s, 3 pages, 10 panels).
 Best for: true stories with a hero moment, "how X was invented", accidental discoveries, survival tales, history
 anecdotes, "the man who...". Not for data-heavy explainers (use Breakdown) or body science (Deep Dive / Pulse).
