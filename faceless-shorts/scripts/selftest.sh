@@ -27,6 +27,7 @@ for r in "${RUNS[@]}"; do
     cd "$P" || exit 1; echo "== $r"
     if [ $VOICE = 1 ]; then "$PY" "$SKILL/scripts/voice.py" . && "$PY" "$SKILL/scripts/words.py" . || exit 1
     else "$PY" "$SKILL/scripts/estimate.py" . || exit 1; fi
+    if [ -f tools/props_fetch.mjs ]; then node tools/props_fetch.mjs --script || exit 1; fi    # 3D props the script uses (links props/)
     node tools/capture.mjs check | tee review/check.txt; grep -q "CHECK OK" review/check.txt || exit 1
     node tools/capture.mjs cues && "$PY" tools/mix.py . || exit 1
     node tools/capture.mjs sheet review/all.jpg 1 8 || exit 1

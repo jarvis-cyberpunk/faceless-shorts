@@ -17,7 +17,10 @@ if [ -n "$LOOK" ] && [ -d "$SRC-$LOOK" ]; then SRC="$SRC-$LOOK"; LOOK=""; fi
 [ -d "$SRC" ] || { echo "no style '$STYLE' ($USAGE)" >&2; exit 2; }
 DST="$PARENT/$NAME"
 [ -e "$DST" ] && { echo "$DST already exists: pick another name" >&2; exit 2; }
-mkdir -p "$PARENT"; cp -R "$SRC" "$DST"; mkdir -p "$DST/renders" "$DST/review"
+mkdir -p "$PARENT" "$DST"
+# copy the example, but not links to shared libraries (props/, lookbook/): cp would copy hundreds of MB through them
+for f in "$SRC"/* "$SRC"/.[!.]*; do [ -e "$f" ] || continue; case "$(basename "$f")" in props|lookbook) continue ;; esac; cp -R "$f" "$DST/"; done
+mkdir -p "$DST/renders" "$DST/review"
 # Packed installs keep files several styles share once in SKILL/shared/; example/.shared lists "<path in example><TAB><shared file>"
 if [ -f "$DST/.shared" ]; then
   while IFS=$'\t' read -r rel name; do [ -n "$rel" ] || continue; mkdir -p "$(dirname "$DST/$rel")"; cp "$SKILL/shared/$name" "$DST/$rel"; done < "$DST/.shared"
@@ -29,4 +32,5 @@ if [ -n "$LOOK" ]; then
   sed -i.bak "s/\"look\": *\"[^\"]*\"/\"look\": \"$LOOK\"/" "$DST/script.json" && rm -f "$DST/script.json.bak"
 fi
 echo "$DST"
+[ -f "$DST/tools/props_fetch.mjs" ] && echo "3D props: node tools/props_fetch.mjs --script (downloads what script.json uses, links props/)"
 echo "style: $STYLE. Read $SKILL/styles/$STYLE/STYLE.md, then rewrite script.json + src/shots.js"

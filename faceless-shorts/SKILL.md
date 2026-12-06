@@ -1,6 +1,6 @@
 ---
 name: faceless-shorts
-description: Make narrated faceless YouTube Shorts / TikToks / Reels in code, locally: free local AI voice, word-synced captions, $0. Styles: Deep Dive 3D ("what happens if" body/science), Night File 3D (mysteries, true crime), Inside Out (flat 2D x-ray explainers), Stick Story (survival steps), Paper Atlas (history, maps), Tall Tale 3D (funny true stories), Breakdown (myth-vs-fact infographics), Comic (true stories as comic-book pages), Pixel Art (a true story as a retro video game), Anime (heartfelt true stories), Blueprint (how things work, engineering drawings), Madhubani (Indian folk-painting stories), Shadow Puppet (myths, fables), Warli (folk tales), Upgrade Ladder 3D (an invention's evolution, "from a log to an e-bike"). Use whenever someone wants a faceless short, a Zack D. Films style video, a mystery, survival, history, funny true story, myth-vs-fact, "how X works" or "how X was invented" short, or a video in one of these styles, even from just a topic. Can also upload to YouTube via Zapier when asked.
+description: Make narrated faceless YouTube Shorts / TikToks / Reels in code, locally: free local AI voice, word-synced captions, $0. Styles: Deep Dive 3D ("what happens if" body/science), Night File 3D (mysteries, true crime), Inside Out (flat 2D x-ray explainers), Stick Story (survival steps), Paper Atlas (history, maps), Tall Tale 3D (funny true stories), Breakdown (myth-vs-fact infographics), Pulse 3D (the body over time: "what happens if you stop X for N days"), Comic (true stories as comic-book pages), Pixel Art (a true story as a retro video game), Anime (heartfelt true stories), Blueprint (how things work, engineering drawings), Madhubani (Indian folk-painting stories), Shadow Puppet (myths, fables), Warli (folk tales), Upgrade Ladder 3D (an invention's evolution, "from a log to an e-bike"). Use whenever someone wants a faceless short, a Zack D. Films style video, a mystery, survival, history, funny true story, myth-vs-fact, "how X works" or "how X was invented" short, or a video in one of these styles, even from just a topic. Can also upload to YouTube via Zapier when asked.
 ---
 
 # Faceless Shorts
@@ -20,6 +20,7 @@ if the user keeps their videos on another drive, set the `FACELESS_PROJECTS` env
 | **Paper Atlas** `paper-atlas` | history in cut paper: parchment maps, crimson routes, gold date ribbons, period figures | 30-45 s · 9:16 |
 | **Tall Tale 3D** `tall-tale` | funny true stories: flat 2D cartoon people (big round heads, ink outlines) acting in a sunny 3D small-town world, camera always moving, one-word captions | 40-60 s · 9:16 |
 | **Breakdown** `breakdown` | infographic explainer as a page of notes: graph paper / navy pages, tall condensed headlines with one accent line, cards, rubber stamps, bar charts and report cards, dot people, highlighter subtitles, an episode tab. Themes `midnight` (default: purple on black, pill subtitles) · `notebook` · `classic`, any accent colour | 30-50 s · 9:16 |
+| **Pulse 3D** `pulse` | "what happens if…" over time: a real person scanned into an amber hologram (solid organs inside), a time ribbon (HOUR 8 → DAY 3), live body meters, macro blood and cell worlds, coral alerts | 30-60 s or 60-180 s · 9:16 |
 | **Comic** `comic` | a true story as a printed comic page: ink outlines, halftone dots, panels that slam in on their words, a camera gliding panel to panel, yellow caption-box subtitles, balloons, ZOOM! / AHA! sound words, characters who act it out. Ten themes: `golden` (default) · `noir` · `pop` · `pulp` · `sunday` · `clear` · `manga` · `katha` (Indian) · `neon` · `sepia` | 35-50 s · 9:16 |
 | **Pixel Art** `pixel` | a true story played as a video game, in pixels: an RPG dialog box that types the narration, a player card, HUD counters, +1 popups, NEW QUEST! / ITEM GET! / GAME CLEAR! screens. Looks `diorama` (default: a 3D room of pixel-textured blocks with sprite people and an orbiting camera) · `sidescroll` (a sharp 2D side view that pans) · `retro` (8-bit synthwave world, themes `synthwave` · `gameboy`) | 35-50 s · 9:16 |
 | **Anime** `anime` | a heartfelt true story as a TV-anime short: cel-shaded people and animals (one hard shadow, a rim of light), painted skies with big clouds, golden hour / rain / snow / cherry petals, bloom and lens flare, a title card, place cards, an eye shot, emotion marks, a season montage with a rolling year, fansub captions. Themes `tv` (default) · `film` (a warm, grainy memory) | 35-50 s · 9:16 |
@@ -31,7 +32,7 @@ if the user keeps their videos on another drive, set the `FACELESS_PROJECTS` env
 
 Which style: body / health / science "what happens if" → **Deep Dive 3D** (or **Inside Out** for a lighter, faster 2D
 look) · creepy, unexplained, true crime, "this happened in 1971" → **Night File 3D** · survival, life hacks, "here's what
-you do" → **Stick Story** · a historical event, "how X happened" → **Paper Atlas** · a funny or clever true story, a con, a loophole, "this guy did X" → **Tall Tale 3D**. · a myth vs fact, "where did this rule come from", numbers or a system explained, an episode series → **Breakdown** · an invention or discovery story, "the man who...", a true tale with a hero moment → **Comic** (or **Pixel Art** for a playful retro-game telling: quests, collecting, trial and error, gaming and tech) · a true story with feeling (loyalty, friendship, a long wait, a kindness, an animal, time passing) → **Anime** · how a machine, gadget or everyday object works, "why does X do Y" → **Blueprint** · an Indian story: history, a festival's origin, a folk tale, an inspiring artist, village or women's story → **Madhubani** · a myth, legend, fable or folk tale acted out by characters → **Shadow Puppet** · an Indian village, tribal or folk story, a rural hero, a children's fable → **Warli** · how a machine got to be what it is, "from a barrel to a submarine", an invention's evolution step by step → **Upgrade Ladder 3D**. If it isn't obvious, ask once.
+you do" → **Stick Story** · a historical event, "how X happened" → **Paper Atlas** · a funny or clever true story, a con, a loophole, "this guy did X" → **Tall Tale 3D**. · a myth vs fact, "where did this rule come from", numbers or a system explained, an episode series → **Breakdown** · the body over time, "what happens if you stop / don't X for N days" → **Pulse 3D** · an invention or discovery story, "the man who...", a true tale with a hero moment → **Comic** (or **Pixel Art** for a playful retro-game telling: quests, collecting, trial and error, gaming and tech) · a true story with feeling (loyalty, friendship, a long wait, a kindness, an animal, time passing) → **Anime** · how a machine, gadget or everyday object works, "why does X do Y" → **Blueprint** · an Indian story: history, a festival's origin, a folk tale, an inspiring artist, village or women's story → **Madhubani** · a myth, legend, fable or folk tale acted out by characters → **Shadow Puppet** · an Indian village, tribal or folk story, a rural hero, a children's fable → **Warli** · how a machine got to be what it is, "from a barrel to a submarine", an invention's evolution step by step → **Upgrade Ladder 3D**. If it isn't obvious, ask once.
 
 Each style = `styles/<style>/style-sheet.png` (the look in one image, drawn by the style's own code) + `STYLE.md` (the rules + the engine manual) +
 `example/` (a complete project that renders as-is). **Read the style's STYLE.md in full before planning.**
@@ -44,7 +45,7 @@ contact sheet and clip it names and look at them.
 
 ## 1. Intake (ONE message, defaults filled in)
 Ask only what's unknown, all at once: topic (or "you pick 3 ideas"), a link to a short whose format they like (optional),
-length (default ~30 s), voice (`SKILL/scripts/py SKILL/scripts/voice.py --list`; default `am_michael`), voiceover mode:
+length: **short** 30-60 s (default) or **extended short** 60-180 s (a timeline across several places), voice (`SKILL/scripts/py SKILL/scripts/voice.py --list`; default `am_michael`), voiceover mode:
 **AI voice** (default) · **their own recording** (they record after seeing the script; `words.py --audio`) ·
 **captions-only** (no voice yet; `estimate.py`), music (built-in bed · none · their own royalty-free file), end line / handle.
 If the chosen style has looks or themes, ask that as one quick multiple-choice question in the same message, default
@@ -59,7 +60,7 @@ one line each (what we see, what moves, which word it lands on) · new component
 their sources. Ask **"Build it?"** and wait.
 
 **Script rules.** Write it the way a person actually talks to a friend: full, flowing sentences with connecting words
-("Well,", "where", "but", "so", "which means"), not a list of short caption-like statements. ~90-110 words for 35 s.
+("Well,", "where", "but", "so", "which means"), not a list of short caption-like statements. ~2.7 words per second: ~90-160 words for a short (30-60 s), ~160-480 for an extended short (60-180 s).
 **A line is a CUT, not a sentence**: split each sentence into 1-3 lines at natural pauses (commas, "and", "where"), so
 the picture changes every 1.5-3.5 s while the voice keeps flowing (voice.py speaks each whole sentence in one pass).
 Shape: hook question, then escalation, a myth or surprise, a twist ("but if you…"), a punchy last line that loops.
@@ -128,7 +129,7 @@ engine/kit map, components, shot anatomy, cue types, QA pitfalls) and a complete
 shared scripts (voice, words, estimate, new_video, selftest) work unchanged. Add a row to the table above and run
 `selftest.sh` until every style passes.
 
-## 3D styles (Deep Dive, Night File, Tall Tale, Upgrade Ladder)
+## 3D styles (Deep Dive, Night File, Tall Tale, Pulse, Upgrade Ladder)
 They render real 3D with three.js in headless Chrome. With a graphics card it's fast and full quality. Without one
 (a laptop without GPU acceleration, a cloud sandbox) render with `SOFTWARE_GL=1 QS='&res=0.6&aa=0&shadow=1024'
 FPS=24` in front of `node tools/capture.mjs ...` (≈2 s per frame; tell the user the render time up front, run it in the
