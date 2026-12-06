@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face { font-family: 'Inter'; font-weight: 900; src: url('fonts/Inter-Black.otf'); } html,body{margin:0;background:#111} #cv{width:100%} #gl{display:none}</style></head>
+<body><canvas id="cv" width="1920" height="620"></canvas><canvas id="gl" width="240" height="560"></canvas>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="module">
+import * as THREE from 'three'; import { makeEngine } from './src/core/engine.js'; import { studio } from './src/core/studio.js'; import { Mannequin, LOOKS } from './src/core/mannequin.js';
+try { await document.fonts.load('900 30px Inter'); const GL = document.getElementById('gl'), c = document.getElementById('cv').getContext('2d'); const E = makeEngine(GL, { w: 240, h: 560 });
+Object.keys(LOOKS).forEach((k, i) => { const W = studio(E, { lane: false }), M = new Mannequin({ look: k }); W.scene.add(M.group); M.group.position.y = 0.95; M.walk(0.9, 0.7); M.group.rotation.y = -0.5;
+ const cam = new THREE.PerspectiveCamera(30, 240 / 560, 0.05, 50); cam.position.set(1.2, 1.2, 3.6); cam.lookAt(0, 0.9, 0); E.render(W.scene, cam, { aperture: 0, vignette: 0.15 });
+ c.drawImage(GL, i * 240, 0); c.fillStyle = '#fff'; c.font = '900 30px Inter'; c.fillText(k, i * 240 + 16, 600); });
+window.SHEET_READY = true; } catch (e) { window.SHEET_ERROR = String(e.stack || e); }
+</script></body></html>
