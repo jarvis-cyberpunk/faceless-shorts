@@ -1,0 +1,85 @@
+{
+ "duration": 65.632,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In 1701, in the Shogun's castle at Edo, an official named Kira mocked a young lord, Asano, one time too many.",
+   "start": 0.5,
+   "end": 10.046
+  },
+  {
+   "i": 1,
+   "text": "Asano drew his sword. In the castle, that was a crime punished by death.",
+   "start": 10.366,
+   "end": 14.99
+  },
+  {
+   "i": 2,
+   "text": "He was sentenced that same day, and his 300 samurai became ronin: warriors with no master.",
+   "start": 15.31,
+   "end": 21.794
+  },
+  {
+   "i": 3,
+   "text": "Kira walked free.",
+   "start": 22.114,
+   "end": 23.234
+  },
+  {
+   "i": 4,
+   "text": "Their leader, Oishi, moved away and pretended to drown his life in sake, so Kira's spies would stop watching.",
+   "start": 23.554,
+   "end": 31.228
+  },
+  {
+   "i": 5,
+   "text": "For almost two years, they waited.",
+   "start": 31.548,
+   "end": 33.294
+  },
+  {
+   "i": 6,
+   "text": "Then, on a snowy night in 1703, 47 of them gathered in secret.",
+   "start": 33.614,
+   "end": 39.697
+  },
+  {
+   "i": 7,
+   "text": "They stormed Kira's mansion, and found him hiding in a woodshed.",
+   "start": 40.017,
+   "end": 43.773
+  },
+  {
+   "i": 8,
+   "text": "At dawn, they carried his head through the snow, to their master's grave.",
+   "start": 44.093,
+   "end": 48.187
+  },
+  {
+   "i": 9,
+   "text": "The Shogun sentenced them to death, and they accepted it.",
+   "start": 48.507,
+   "end": 51.638
+  },
+  {
+   "i": 10,
+   "text": "They were buried beside their lord, at Sengakuji temple.",
+   "start": 51.958,
+   "end": 55.355
+  },
+  {
+   "i": 11,
+   "text": "Three hundred years later, people still burn incense at their graves.",
+   "start": 55.675,
+   "end": 59.738
+  },
+  {
+   "i": 12,
+   "text": "47 graves. One word: loyalty.",
+   "start": 60.058,
+   "end": 62.912
+  }
+ ]
+}

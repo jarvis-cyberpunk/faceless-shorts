@@ -1,0 +1,42 @@
+{
+  "title": "The 47 Ronin",
+  "theme": "edo",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 2.4,
+  "gap": 0.32,
+  "music": "bed",
+  "pronounce": {
+    "Edo": "ˈɛdoʊ",
+    "Asano": "ɑːsˈɑːnoʊ",
+    "Kira": "kˈiːɹə",
+    "Oishi": "oʊˈiːʃi",
+    "Sengakuji": "sɛŋɡˈɑːkuːdʒi",
+    "ronin": "ɹˈoʊnɪn",
+    "Shogun": "ʃˈoʊɡən",
+    "sake": "sˈɑːkeɪ",
+    "samurai": "sˈæmʊɹaɪ"
+  },
+  "sources": [
+    "The Ako incident: in 1701 (Genroku 14), Asano Naganori, lord of Ako, drew his sword on the master of ceremonies Kira Yoshinaka inside Edo Castle after repeated slights; drawing a blade in the castle was a capital offence. Asano was ordered to commit seppuku that day and his domain was confiscated; Kira was not punished (Encyclopaedia Britannica, 'Forty-seven Ronin')",
+    "About 300 retainers became ronin. Their chief retainer Oishi Kuranosuke (Yoshio) moved to Yamashina near Kyoto and was said to live a dissolute life to put Kira's watchers off guard (Britannica; Wikipedia, 'Forty-seven ronin')",
+    "On the snowy night of the 14th day of the 12th month of Genroku 15 (30-31 January 1703), 47 ronin attacked Kira's mansion in Honjo, Edo, found him hiding in a storehouse, killed him and carried his head to Asano's grave at Sengaku-ji (Britannica; Sengaku-ji temple history)",
+    "The shogunate ordered them to commit seppuku on 20 March 1703 (46 died; the 47th, Terasaka Kichiemon, had been sent away); they were buried beside Asano at Sengaku-ji, where visitors still burn incense, especially at the Gishi-sai festival each 14 December (Sengaku-ji; Wikipedia)"
+  ],
+  "lines": [
+    { "text": "In 1701, in the Shogun's castle at Edo, an official named Kira mocked a young lord, Asano, one time too many.", "caps": "In *1701, in the Shogun's castle at *Edo, an official named *Kira mocked a young lord, *Asano, one time too many." },
+    { "text": "Asano drew his sword. In the castle, that was a crime punished by death.", "caps": "Asano *drew his *sword. In the castle, that was a crime punished by *death." },
+    { "text": "He was sentenced that same day, and his 300 samurai became ronin: warriors with no master.", "caps": "He was sentenced that same day, and his *300 *samurai became *ronin: warriors with *no *master." },
+    { "text": "Kira walked free.", "caps": "Kira walked *free." },
+    { "text": "Their leader, Oishi, moved away and pretended to drown his life in sake, so Kira's spies would stop watching.", "caps": "Their leader, *Oishi, moved away and pretended to drown his life in *sake, so Kira's *spies would stop watching." },
+    { "text": "For almost two years, they waited.", "caps": "For almost *two *years, they *waited." },
+    { "text": "Then, on a snowy night in 1703, 47 of them gathered in secret.", "caps": "Then, on a *snowy night in *1703, *47 of them gathered in secret." },
+    { "text": "They stormed Kira's mansion, and found him hiding in a woodshed.", "caps": "They *stormed Kira's mansion, and found him hiding in a *woodshed." },
+    { "text": "At dawn, they carried his head through the snow, to their master's grave.", "caps": "At *dawn, they carried his head through the snow, to their master's *grave." },
+    { "text": "The Shogun sentenced them to death, and they accepted it.", "caps": "The Shogun sentenced them to *death, and they *accepted it." },
+    { "text": "They were buried beside their lord, at Sengakuji temple.", "caps": "They were buried *beside their *lord, at *Sengakuji temple." },
+    { "text": "Three hundred years later, people still burn incense at their graves.", "caps": "*Three *hundred years later, people still burn *incense at their graves." },
+    { "text": "47 graves. One word: loyalty.", "caps": "*47 graves. One word: *loyalty." }
+  ]
+}
