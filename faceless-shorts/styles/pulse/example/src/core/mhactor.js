@@ -20,7 +20,8 @@ export class MHActor {
   /** load a whole cast built by tools/mh_cast.mjs: { role: MHActor } */
   static async loadCast(dir = 'assets/people') {
     const info = await (await fetch(`${dir}/cast.json`)).json(), out = {};
-    await Promise.all(Object.entries(info).map(async ([role, rt]) => { out[role] = await MHActor.load(`${dir}/${role}.glb`, rt); }));
+    const got = await Promise.all(Object.entries(info).map(([role, rt]) => MHActor.load(`${dir}/${role}.glb`, rt)));
+    Object.keys(info).forEach((role, i) => { out[role] = got[i]; });   // cast.json order, not load order
     return out;
   }
 
