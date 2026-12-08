@@ -5,7 +5,7 @@ inside. Everything in the painting is drawn the way a miniature is made. A fine 
 colour washes in, and then the gold goes on. People stand in profile: jama robes, turbans and veils, and the emperor
 has a gold halo. Text sits in plaques, small text panels with lobed ends that unroll. Between scenes the **page
 turns** to the next painting. Captions sit in a matching cartouche at the foot of the page. All code: canvas 2D, our
-own figures and buildings, one font (Caladea Bold, Apache 2.0).
+own figures and buildings, one font (Caladea Bold, SIL OFL).
 
 Four **themes** share one engine (`script.json` `"theme"`). `style-sheet.png` shows all four on the same moments.
 

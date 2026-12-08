@@ -5,7 +5,7 @@ first, then each colour block lands and slips into register. The prints have bok
 fading to the horizon), flat colour, bold key lines and paper grain over everything. Samurai stand in profile with
 topknots, hakama and two swords. Titles go in cartouches, the coloured slips with a red tab, and red seals stamp
 down. Between scenes **a great wave** sweeps across, carrying the old print away and leaving the next. Captions sit on
-a matching slip. All code: canvas 2D, our own figures and buildings, one font (Caladea Bold, Apache 2.0).
+a matching slip. All code: canvas 2D, our own figures and buildings, one font (Caladea Bold, SIL OFL).
 
 Four **themes** share one engine (`script.json` `"theme"`). `style-sheet.png` shows all four on the same moments.
 

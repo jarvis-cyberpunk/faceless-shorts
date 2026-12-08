@@ -78,7 +78,7 @@ keywords. Keep the figures' important parts out of screen y 1600-1800 (or let th
 | `src/main.js` | boot, theme (`script.theme`, `?theme=` override), fonts, per frame: paper → camera → sheet → vignette → caption → fades; `window.OP` |
 | `tools/capture.mjs` | `check` · `cues` · `sheet` · `frames` · `video [start end] [--draft]` · `preview` (`QS` env appends to the URL) |
 | `tools/mix.py` | voice + music bed (ducked) + procedural effects → `data/mix.wav` |
-| `fonts/` | IBM Plex Mono Bold + Medium (SIL OFL), Caladea Bold (Apache 2.0) |
+| `fonts/` | IBM Plex Mono Bold + Medium (SIL OFL), Caladea Bold (SIL OFL) |
 
 ## 5. The kit (`kit.js`)
 **Theme** `THEMES`, live `C` (`C.ink`, `C.hi`, `C.paper`, `C.font`...), `setTheme(name)`.
