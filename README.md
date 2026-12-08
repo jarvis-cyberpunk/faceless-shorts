@@ -10,12 +10,14 @@ renders the MP4. If you ask, it can also upload the finished short to YouTube th
 
 ## Contents
 1. [What you need](#what-you-need)
-2. [Setup](#setup)
-3. [How a video is made](#how-a-video-is-made)
-4. [The styles](#the-styles)
-5. [Using it on claude.ai: build the zips and upload them](#using-it-on-claudeai-build-the-zips-and-upload-them)
-6. [Repository layout](#repository-layout)
-7. [License](#license)
+2. [Get the code](#get-the-code)
+3. [Setup](#setup)
+4. [How a video is made](#how-a-video-is-made)
+5. [The styles](#the-styles)
+6. [Using it on claude.ai: build the zips and upload them](#using-it-on-claudeai-build-the-zips-and-upload-them)
+7. [Making a video with a style on claude.ai](#making-a-video-with-a-style-on-claudeai)
+8. [Repository layout](#repository-layout)
+9. [License](#license)
 
 ## What you need
 
@@ -45,9 +47,31 @@ Only for **Pulse 3D** new casts: Blender 4.2+ with the MPFB2 (MakeHuman) extensi
 **Hardware:** any computer that runs Chrome. A graphics card speeds up the 3D styles (Chrome draws on the GPU; encoding is
 on the CPU). A 60-second short takes roughly 3-6 minutes to render. About 1 GB of disk for the models, plus your videos.
 
+## Get the code
+
+**Option A: clone with Git** (recommended: you can update later with `git pull`, and you need a clone to build the
+claude.ai zips).
+```bash
+git clone https://github.com/jarvis-cyberpunk/faceless-shorts.git
+cd faceless-shorts
+```
+
+**Option B: download a ZIP** (no Git needed). On the GitHub page click the green **Code** button →
+**Download ZIP**, then unzip it anywhere. The folder is called `faceless-shorts-main`. A downloaded ZIP has no Git
+history, so `build_upload.py` won't run from it; use Option A if you want to upload to claude.ai.
+
+Either way you get the repository; the skill itself is the `faceless-shorts/` folder inside it.
+
 ## Setup
 
-1. Put the `faceless-shorts/` folder at `~/.claude/skills/faceless-shorts/` (or install the plugin).
+1. Copy the `faceless-shorts/` folder (the one inside the repository, with `SKILL.md` in it) to your Claude skills
+   folder, so that the file ends up at `~/.claude/skills/faceless-shorts/SKILL.md`:
+   ```bash
+   mkdir -p ~/.claude/skills
+   cp -r faceless-shorts ~/.claude/skills/        # run this inside the cloned or unzipped repository
+   ```
+   On Windows `~` is your user folder (`C:\Users\<you>\.claude\skills\faceless-shorts\`); the commands above work as-is
+   in Git Bash. To pick up a new version later, `git pull` and copy the folder again.
 2. Run the one-time setup. It is safe to re-run and prints **All set** when everything works:
    ```bash
    bash ~/.claude/skills/faceless-shorts/scripts/setup.sh
@@ -301,9 +325,58 @@ What the build does:
 - checks every claude.ai rule before writing (name, description, files, size, `SKILL.md` header, shared files), then
   opens each zip again to make sure it's complete.
 
+Run the build from a Git clone (see [Get the code](#get-the-code)) and pass your own output path as the last argument,
+for example `python build_upload.py ./skill-builds/faceless-shorts.zip`; the zips are written into that folder.
+
 To install on claude.ai: **Customize → Skills / Plugins → Upload**, choose a zip, then **Upload**. Do this for each zip
 you want. Remove older faceless-shorts skills first so Claude doesn't see the same style twice. Code execution must be
 turned on in your settings for skills to run.
+
+Which zip has which styles:
+
+| zip | styles |
+|---|---|
+| `faceless-shorts-art.zip` | Madhubani, Warli, Miniature, Ukiyo-e, Shadow Puppet |
+| `faceless-shorts-explainers.zip` | Inside Out, Breakdown, Blueprint, Stick Story, Whiteboard, Chalkboard |
+| `faceless-shorts-stories.zip` | Comic, Pixel Art, Anime, Cel Anime 80s, Paper Atlas |
+| `faceless-shorts-3d.zip` | Deep Dive 3D, Night File 3D, Tall Tale 3D, Upgrade Ladder 3D |
+| `faceless-shorts-pulse.zip` | Pulse 3D |
+
+## Making a video with a style on claude.ai
+
+Once a zip is uploaded there is nothing to open or run by hand: you just ask in a chat.
+
+1. **Check the skill is on.** In **Customize → Skills**, the uploaded skill (for example `faceless-shorts-stories`)
+   should be switched on, and **code execution** must be on in your settings.
+2. **Start a new chat, type `/` and the skill's name, then the style and the topic.** The skill name is the zip's name
+   without `.zip` (the table above); typing `/` shows a list, so you can also pick it from there. Then name the style
+   (as in the tables above) and your topic:
+   ```
+   /faceless-shorts-art Make a Ukiyo-e short about the 47 Ronin, edo theme
+   /faceless-shorts-art Make a Madhubani short about how Diwali began
+   /faceless-shorts-explainers Make a Blueprint short: why does a pressure cooker whistle?
+   /faceless-shorts-explainers Make a Whiteboard short: why do onions make you cry? Just go with the defaults
+   /faceless-shorts-stories Make a Comic short about how Velcro was invented
+   /faceless-shorts-3d Make a Night File 3D short about D.B. Cooper
+   /faceless-shorts-pulse Make a Pulse 3D short: what happens if you stop drinking water?
+   ```
+   Not sure which style fits? Give only the skill and the topic, for example
+   `/faceless-shorts-stories Make a short about Hachiko, pick the best style`, and Claude picks one of that skill's
+   styles and says why. The code name under each thumbnail (for example `shadow-puppet`) works as the style name too.
+   Typing the request without the `/` also works ("Make a Comic short about..."), but the `/` makes sure the right
+   skill is used.
+3. **Answer the one intake message.** Claude asks, all at once, only what it doesn't know: length (short 30-60 s or
+   extended 60-180 s), voice, music, an end line, and the style's theme as a quick multiple choice (Blueprint picks its
+   theme itself). Reply with your choices, or *"just go"* for the defaults.
+4. **Approve the plan.** Claude shows the title, the full narration, the shot list and the facts with their sources,
+   then asks **"Build it?"**. Ask for changes, or say *"yes"*.
+5. **Get the video.** Claude makes the voice, the captions and the scenes, checks a contact sheet of the whole video
+   and renders the MP4, which you download from the chat.
+
+**If rendering doesn't work on claude.ai.** The online sandbox may be missing Chrome, ffmpeg or the voice models, or be
+too slow for the 3D styles. Then ask Claude to *"give me the project folder as a zip"*, download it, and on your own
+computer (after [Setup](#setup)) unzip it and ask Claude Code: *"render this faceless-shorts project"*. Pulse 3D can't
+build new realistic people on claude.ai (that needs Blender); stories that use its three included people still work.
 
 ## Repository layout
 
