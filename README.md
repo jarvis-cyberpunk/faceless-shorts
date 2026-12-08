@@ -86,51 +86,187 @@ Videos are 9:16, 30 fps, usually 45-70 seconds. Names Kokoro gets wrong go in a 
 
 Each style folder has a **style sheet** (`style-sheet.png`: the look and its themes at a glance), a **style guide**
 (`STYLE.md`: the rules Claude follows) and **a finished example project** (`example/`: renders as-is). The styles are
-grouped the same way as the upload zips: similar styles together. Each **▶ clip** is a 5-second preview in `previews/`:
-every style tells the same two lines ("A tiny seed fell into the soil. Years later, it was a tree."), so you can compare
-the looks side by side.
+grouped the same way as the upload zips: similar styles together.
+
+Each moving thumbnail is the real film. Every style tells the same two lines ("A tiny seed fell into the soil. Years
+later, it was a tree."), so you can compare the looks side by side. Click a thumbnail or "preview" to get its 5-second
+MP4 with sound (540×960, 9:16).
 
 ### Art and history (`faceless-shorts-art`)
-| style | what it looks like | example | preview |
-|---|---|---|---|
-| **Madhubani** `madhubani` | Indian stories as a living Mithila folk painting: black outlines draw themselves, colour floods in | *The earthquake that revealed Madhubani* | [▶ clip](previews/madhubani.mp4) |
-| **Warli** `warli` | folk tales painted in white on a mud wall; triangle people walk and dance; fresh mud wipes each scene | *The boy who painted instead of speaking* | [▶ clip](previews/warli.mp4) |
-| **Miniature** `miniature` | Indian court history as pages of a Mughal album: ink, colour, then gold; the page turns | *A promise kept in marble* (the Taj Mahal) | [▶ clip](previews/miniature.mp4) |
-| **Ukiyo-e** `ukiyoe` | Japanese legends as woodblock prints: key block, colour blocks, bokashi skies, a great wave between prints | *The 47 Ronin* | [▶ clip](previews/ukiyoe.mp4) |
-| **Shadow Puppet** `shadow-puppet` | myths on a lit shadow screen: jointed cut-out puppets, light through punched patterns | *How Ganesha got his elephant head* | [▶ clip](previews/shadow-puppet.mp4) |
+<table>
+<tr>
+<td align="center" valign="top" width="25%">
+<a href="previews/madhubani.mp4"><img src="previews/thumbs/madhubani.webp" width="180" alt="Madhubani preview"></a><br>
+<b>01 · Madhubani</b><br>
+<sub>Indian stories as a living Mithila folk painting: black outlines draw themselves, colour floods in</sub><br>
+<sub>example: <i>The earthquake that revealed Madhubani</i></sub><br>
+<sub><code>madhubani</code> · download: <a href="previews/madhubani.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/warli.mp4"><img src="previews/thumbs/warli.webp" width="180" alt="Warli preview"></a><br>
+<b>02 · Warli</b><br>
+<sub>folk tales painted in white on a mud wall; triangle people walk and dance; fresh mud wipes each scene</sub><br>
+<sub>example: <i>The boy who painted instead of speaking</i></sub><br>
+<sub><code>warli</code> · download: <a href="previews/warli.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/miniature.mp4"><img src="previews/thumbs/miniature.webp" width="180" alt="Miniature preview"></a><br>
+<b>03 · Miniature</b><br>
+<sub>Indian court history as pages of a Mughal album: ink, colour, then gold; the page turns</sub><br>
+<sub>example: <i>A promise kept in marble</i> (the Taj Mahal)</sub><br>
+<sub><code>miniature</code> · download: <a href="previews/miniature.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/ukiyoe.mp4"><img src="previews/thumbs/ukiyoe.webp" width="180" alt="Ukiyo-e preview"></a><br>
+<b>04 · Ukiyo-e</b><br>
+<sub>Japanese legends as woodblock prints: key block, colour blocks, bokashi skies, a great wave between prints</sub><br>
+<sub>example: <i>The 47 Ronin</i></sub><br>
+<sub><code>ukiyoe</code> · download: <a href="previews/ukiyoe.mp4">preview</a></sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%">
+<a href="previews/shadow-puppet.mp4"><img src="previews/thumbs/shadow-puppet.webp" width="180" alt="Shadow Puppet preview"></a><br>
+<b>05 · Shadow Puppet</b><br>
+<sub>myths on a lit shadow screen: jointed cut-out puppets, light through punched patterns</sub><br>
+<sub>example: <i>How Ganesha got his elephant head</i></sub><br>
+<sub><code>shadow-puppet</code> · download: <a href="previews/shadow-puppet.mp4">preview</a></sub>
+</td>
+</tr>
+</table>
 
 Coming next in this group: Ink Wash, Paper Cut-out, Stained Glass.
 
 ### Explainers (`faceless-shorts-explainers`)
-| style | what it looks like | example | preview |
-|---|---|---|---|
-| **Inside Out** `inside-out` | flat 2D x-ray explainers | *What if you swallow gum?* | [▶ clip](previews/inside-out.mp4) |
-| **Breakdown** `breakdown` | myth-vs-fact infographics on graph paper: headlines, stamps, charts, dot people | *Where did 10,000 steps come from?* | [▶ clip](previews/breakdown.mp4) |
-| **Blueprint** `blueprint` | how things work, as an engineering drawing that plots itself | *Why does a pressure cooker whistle?* | [▶ clip](previews/blueprint.mp4) |
-| **Stick Story** `stick-story` | stick-figure survival steps | *What if the power went out for 3 days?* | [▶ clip](previews/stick-story.mp4) |
-| **Whiteboard** `whiteboard` | "why does..." explainers drawn live in marker, an eraser between scenes | *Why onions make you cry* | [▶ clip](previews/whiteboard.mp4) |
-| **Chalkboard** `chalkboard` | school-science explainers drawn live in chalk on a green board | *Why hot tea goes cold so fast* | [▶ clip](previews/chalkboard.mp4) |
+<table>
+<tr>
+<td align="center" valign="top" width="25%">
+<a href="previews/inside-out.mp4"><img src="previews/thumbs/inside-out.webp" width="180" alt="Inside Out preview"></a><br>
+<b>06 · Inside Out</b><br>
+<sub>flat 2D x-ray explainers</sub><br>
+<sub>example: <i>What if you swallow gum?</i></sub><br>
+<sub><code>inside-out</code> · download: <a href="previews/inside-out.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/breakdown.mp4"><img src="previews/thumbs/breakdown.webp" width="180" alt="Breakdown preview"></a><br>
+<b>07 · Breakdown</b><br>
+<sub>myth-vs-fact infographics on graph paper: headlines, stamps, charts, dot people</sub><br>
+<sub>example: <i>Where did 10,000 steps come from?</i></sub><br>
+<sub><code>breakdown</code> · download: <a href="previews/breakdown.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/blueprint.mp4"><img src="previews/thumbs/blueprint.webp" width="180" alt="Blueprint preview"></a><br>
+<b>08 · Blueprint</b><br>
+<sub>how things work, as an engineering drawing that plots itself</sub><br>
+<sub>example: <i>Why does a pressure cooker whistle?</i></sub><br>
+<sub><code>blueprint</code> · download: <a href="previews/blueprint.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/stick-story.mp4"><img src="previews/thumbs/stick-story.webp" width="180" alt="Stick Story preview"></a><br>
+<b>09 · Stick Story</b><br>
+<sub>stick-figure survival steps</sub><br>
+<sub>example: <i>What if the power went out for 3 days?</i></sub><br>
+<sub><code>stick-story</code> · download: <a href="previews/stick-story.mp4">preview</a></sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%">
+<a href="previews/whiteboard.mp4"><img src="previews/thumbs/whiteboard.webp" width="180" alt="Whiteboard preview"></a><br>
+<b>10 · Whiteboard</b><br>
+<sub>"why does..." explainers drawn live in marker, an eraser between scenes</sub><br>
+<sub>example: <i>Why onions make you cry</i></sub><br>
+<sub><code>whiteboard</code> · download: <a href="previews/whiteboard.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/chalkboard.mp4"><img src="previews/thumbs/chalkboard.webp" width="180" alt="Chalkboard preview"></a><br>
+<b>11 · Chalkboard</b><br>
+<sub>school-science explainers drawn live in chalk on a green board</sub><br>
+<sub>example: <i>Why hot tea goes cold so fast</i></sub><br>
+<sub><code>chalkboard</code> · download: <a href="previews/chalkboard.mp4">preview</a></sub>
+</td>
+</tr>
+</table>
 
 ### Stories (`faceless-shorts-stories`)
-| style | what it looks like | example | preview |
-|---|---|---|---|
-| **Comic** `comic` | true stories as comic-book pages: halftone panels, balloons, ZOOM! sound words | *The dog walk that invented Velcro* | [▶ clip](previews/comic.mp4) |
-| **Pixel Art** `pixel` | a true story played as a video game: 3D pixel diorama, side view or retro 8-bit | *The candy bar that invented the microwave* | [▶ clip](previews/pixel.mp4) |
-| **Anime** `anime` | heartfelt true stories as a TV-anime short: cel shading, painted skies, rain and petals | *The dog who waited* (Hachiko) | [▶ clip](previews/anime.mp4) |
-| **Paper Atlas** `paper-atlas` | history in cut paper and maps | *How one bakery burned down London* | [▶ clip](previews/paper-atlas.mp4) |
+<table>
+<tr>
+<td align="center" valign="top" width="25%">
+<a href="previews/comic.mp4"><img src="previews/thumbs/comic.webp" width="180" alt="Comic preview"></a><br>
+<b>12 · Comic</b><br>
+<sub>true stories as comic-book pages: halftone panels, balloons, ZOOM! sound words</sub><br>
+<sub>example: <i>The dog walk that invented Velcro</i></sub><br>
+<sub><code>comic</code> · download: <a href="previews/comic.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/pixel.mp4"><img src="previews/thumbs/pixel.webp" width="180" alt="Pixel Art preview"></a><br>
+<b>13 · Pixel Art</b><br>
+<sub>a true story played as a video game: 3D pixel diorama, side view or retro 8-bit</sub><br>
+<sub>example: <i>The candy bar that invented the microwave</i></sub><br>
+<sub><code>pixel</code> · download: <a href="previews/pixel.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/anime.mp4"><img src="previews/thumbs/anime.webp" width="180" alt="Anime preview"></a><br>
+<b>14 · Anime</b><br>
+<sub>heartfelt true stories as a TV-anime short: cel shading, painted skies, rain and petals</sub><br>
+<sub>example: <i>The dog who waited</i> (Hachiko)</sub><br>
+<sub><code>anime</code> · download: <a href="previews/anime.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/paper-atlas.mp4"><img src="previews/thumbs/paper-atlas.webp" width="180" alt="Paper Atlas preview"></a><br>
+<b>15 · Paper Atlas</b><br>
+<sub>history in cut paper and maps</sub><br>
+<sub>example: <i>How one bakery burned down London</i></sub><br>
+<sub><code>paper-atlas</code> · download: <a href="previews/paper-atlas.mp4">preview</a></sub>
+</td>
+</tr>
+</table>
 
 ### 3D (`faceless-shorts-3d`)
-| style | what it looks like | example | preview |
-|---|---|---|---|
-| **Deep Dive 3D** `deep-dive` | Zack D. Films-like "what happens if..." body and science explainers | *What happens if you hold your breath?* | [▶ clip](previews/deep-dive.mp4) |
-| **Night File 3D** `night-file` | unsolved mysteries and true crime in dark 3D rooms | *The man who jumped out of a plane* (D.B. Cooper) | [▶ clip](previews/night-file.mp4) |
-| **Tall Tale 3D** `tall-tale` | funny true stories: flat cartoon people in a sunny 3D town | *The girl who was mailed to grandma* | [▶ clip](previews/tall-tale.mp4) |
-| **Upgrade Ladder 3D** `upgrade-ladder` | an invention's history as one 3D object that upgrades step by step | *From a log to an electric bike* | [▶ clip](previews/upgrade-ladder.mp4) |
+<table>
+<tr>
+<td align="center" valign="top" width="25%">
+<a href="previews/deep-dive.mp4"><img src="previews/thumbs/deep-dive.webp" width="180" alt="Deep Dive 3D preview"></a><br>
+<b>16 · Deep Dive 3D</b><br>
+<sub>Zack D. Films-like "what happens if..." body and science explainers</sub><br>
+<sub>example: <i>What happens if you hold your breath?</i></sub><br>
+<sub><code>deep-dive</code> · download: <a href="previews/deep-dive.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/night-file.mp4"><img src="previews/thumbs/night-file.webp" width="180" alt="Night File 3D preview"></a><br>
+<b>17 · Night File 3D</b><br>
+<sub>unsolved mysteries and true crime in dark 3D rooms</sub><br>
+<sub>example: <i>The man who jumped out of a plane</i> (D.B. Cooper)</sub><br>
+<sub><code>night-file</code> · download: <a href="previews/night-file.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/tall-tale.mp4"><img src="previews/thumbs/tall-tale.webp" width="180" alt="Tall Tale 3D preview"></a><br>
+<b>18 · Tall Tale 3D</b><br>
+<sub>funny true stories: flat cartoon people in a sunny 3D town</sub><br>
+<sub>example: <i>The girl who was mailed to grandma</i></sub><br>
+<sub><code>tall-tale</code> · download: <a href="previews/tall-tale.mp4">preview</a></sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="previews/upgrade-ladder.mp4"><img src="previews/thumbs/upgrade-ladder.webp" width="180" alt="Upgrade Ladder 3D preview"></a><br>
+<b>19 · Upgrade Ladder 3D</b><br>
+<sub>an invention's history as one 3D object that upgrades step by step</sub><br>
+<sub>example: <i>From a log to an electric bike</i></sub><br>
+<sub><code>upgrade-ladder</code> · download: <a href="previews/upgrade-ladder.mp4">preview</a></sub>
+</td>
+</tr>
+</table>
 
 ### Pulse (`faceless-shorts-pulse`)
-| style | what it looks like | example | preview |
-|---|---|---|---|
-| **Pulse 3D** `pulse` | the body over time with a realistic cast: a scan turns a person into an amber hologram, a time ribbon, live meters; also comedy skits | *What happens if you stop drinking water?* · skit: `styles/pulse/skits/wet-floor/` | [▶ clip](previews/pulse.mp4) |
+<table>
+<tr>
+<td align="center" valign="top" width="25%">
+<a href="previews/pulse.mp4"><img src="previews/thumbs/pulse.webp" width="180" alt="Pulse 3D preview"></a><br>
+<b>20 · Pulse 3D</b><br>
+<sub>the body over time with a realistic cast: a scan turns a person into an amber hologram, a time ribbon, live meters; also comedy skits</sub><br>
+<sub>example: <i>What happens if you stop drinking water?</i> · skit: <code>styles/pulse/skits/wet-floor/</code></sub><br>
+<sub><code>pulse</code> · download: <a href="previews/pulse.mp4">preview</a></sub>
+</td>
+</tr>
+</table>
 
 To see any style quickly, open its `style-sheet.png`, or render a few frames of its example:
 `node tools/capture.mjs frames review/f "4,20"` inside `styles/<style>/example/`.
@@ -167,7 +303,8 @@ turned on in your settings for skills to run.
 README.md               this file
 LICENSE                 MIT
 build_upload.py         builds the claude.ai upload zips
-previews/<style>.mp4    a 5-second clip of each style's example (not part of the skill or the zips)
+previews/<style>.mp4    a 5-second preview of each style (not part of the skill or the zips)
+previews/thumbs/        the moving thumbnails shown above (animated WebP)
 faceless-shorts/        the skill itself
   SKILL.md              what Claude follows: intake, the steps, which style for which story
   README.md             the short readme that ships inside the skill
