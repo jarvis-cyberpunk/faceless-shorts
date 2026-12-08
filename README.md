@@ -211,8 +211,17 @@ Coming next in this group: Ink Wash, Paper Cut-out, Stained Glass.
 <sub><code>anime</code></sub>
 </td>
 <td align="center" valign="top" width="25%">
+<img src="previews/thumbs/cel-anime-80s.webp" width="180" alt="Cel Anime 80s preview"><br>
+<b>15 · Cel Anime 80s</b><br>
+<sub>quiet true stories and cozy facts as an 80s TV-anime cel: sunset skies, snowfields, star glints, a city-pop bed</sub><br>
+<sub>example: <i>The station kept open for one girl?</i></sub><br>
+<sub><code>cel-anime-80s</code></sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%">
 <img src="previews/thumbs/paper-atlas.webp" width="180" alt="Paper Atlas preview"><br>
-<b>15 · Paper Atlas</b><br>
+<b>16 · Paper Atlas</b><br>
 <sub>history in cut paper and maps</sub><br>
 <sub>example: <i>How one bakery burned down London</i></sub><br>
 <sub><code>paper-atlas</code></sub>
@@ -225,28 +234,28 @@ Coming next in this group: Ink Wash, Paper Cut-out, Stained Glass.
 <tr>
 <td align="center" valign="top" width="25%">
 <img src="previews/thumbs/deep-dive.webp" width="180" alt="Deep Dive 3D preview"><br>
-<b>16 · Deep Dive 3D</b><br>
+<b>17 · Deep Dive 3D</b><br>
 <sub>Zack D. Films-like "what happens if..." body and science explainers</sub><br>
 <sub>example: <i>What happens if you hold your breath?</i></sub><br>
 <sub><code>deep-dive</code></sub>
 </td>
 <td align="center" valign="top" width="25%">
 <img src="previews/thumbs/night-file.webp" width="180" alt="Night File 3D preview"><br>
-<b>17 · Night File 3D</b><br>
+<b>18 · Night File 3D</b><br>
 <sub>unsolved mysteries and true crime in dark 3D rooms</sub><br>
 <sub>example: <i>The man who jumped out of a plane</i> (D.B. Cooper)</sub><br>
 <sub><code>night-file</code></sub>
 </td>
 <td align="center" valign="top" width="25%">
 <img src="previews/thumbs/tall-tale.webp" width="180" alt="Tall Tale 3D preview"><br>
-<b>18 · Tall Tale 3D</b><br>
+<b>19 · Tall Tale 3D</b><br>
 <sub>funny true stories: flat cartoon people in a sunny 3D town</sub><br>
 <sub>example: <i>The girl who was mailed to grandma</i></sub><br>
 <sub><code>tall-tale</code></sub>
 </td>
 <td align="center" valign="top" width="25%">
 <img src="previews/thumbs/upgrade-ladder.webp" width="180" alt="Upgrade Ladder 3D preview"><br>
-<b>19 · Upgrade Ladder 3D</b><br>
+<b>20 · Upgrade Ladder 3D</b><br>
 <sub>an invention's history as one 3D object that upgrades step by step</sub><br>
 <sub>example: <i>From a log to an electric bike</i></sub><br>
 <sub><code>upgrade-ladder</code></sub>
@@ -259,7 +268,7 @@ Coming next in this group: Ink Wash, Paper Cut-out, Stained Glass.
 <tr>
 <td align="center" valign="top" width="25%">
 <img src="previews/thumbs/pulse.webp" width="180" alt="Pulse 3D preview"><br>
-<b>20 · Pulse 3D</b><br>
+<b>21 · Pulse 3D</b><br>
 <sub>the body over time with a realistic cast: a scan turns a person into an amber hologram, a time ribbon, live meters; also comedy skits</sub><br>
 <sub>example: <i>What happens if you stop drinking water?</i> · skit: <code>styles/pulse/skits/wet-floor/</code></sub><br>
 <sub><code>pulse</code></sub>

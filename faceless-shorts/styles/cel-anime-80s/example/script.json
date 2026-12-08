@@ -1,0 +1,37 @@
+{
+  "title": "The Station Kept Open for One Girl?",
+  "theme": "sunset",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "lead": 0.6,
+  "outro": 2.2,
+  "gap": 0.38,
+  "music": "citypop",
+  "sources": [
+    "Wikipedia, 'Kyū-Shirataki Station': unstaffed station with a side platform and a waiting room on JR Hokkaido's Sekihoku Main Line in Engaru, Hokkaido; closure announced July 2015 for low usage; closed 25 March 2016",
+    "Wikipedia, 'Kami-Shirataki Station': the January 2016 viral report of a station kept open for one high-school girl was about Kyū-Shirataki; no evidence the closure date was tied to her graduation; JR revises timetables every March, the end of the Japanese school year",
+    "Global Voices (17 Jan 2016), 'Viral meme about special train service for Hokkaido schoolgirl causes problems for student'",
+    "Bloomberg (28 Mar 2016) and SoraNews24 (27 Mar 2016): the station closed after its lone regular student rider graduated in March 2016"
+  ],
+  "lines": [
+    { "text": "In the snowy north of Japan, there was a tiny station,", "caps": "In the snowy *north of Japan, there was a tiny *station," },
+    { "text": "with one platform, one waiting room,", "caps": "with one *platform, one waiting *room," },
+    { "text": "and almost no one waiting in it.", "caps": "and almost *no one waiting in it." },
+    { "text": "In twenty sixteen, the internet fell in love with a story:", "caps": "In *twenty sixteen, the internet fell in *love with a story:" },
+    { "text": "the railway was keeping it open for just one girl,", "caps": "the railway was keeping it open for just *one girl," },
+    { "text": "so she could get to high school.", "caps": "so she could get to high *school." },
+    { "text": "It went viral around the world.", "caps": "It went *viral around the *world." },
+    { "text": "But here's the thing:", "caps": "But here's the *thing:", "gap": 0.25 },
+    { "text": "that part wasn't really true.", "caps": "that part wasn't really *true." },
+    { "text": "The station was closing anyway, for lack of passengers,", "caps": "The station was closing *anyway, for lack of *passengers," },
+    { "text": "when the timetable changes each March,", "caps": "when the timetable changes each *March," },
+    { "text": "which is also when Japanese schools finish.", "caps": "which is also when Japanese schools *finish." },
+    { "text": "What was true is quieter.", "caps": "What was true is *quieter.", "gap": 0.5 },
+    { "text": "She really was one of its last riders.", "caps": "She really was one of its *last riders." },
+    { "text": "On the first of March, she took the train to her graduation.", "caps": "On the first of *March, she took the train to her *graduation." },
+    { "text": "And a few weeks later, the last train passed,", "caps": "And a few weeks later, the *last train passed," },
+    { "text": "and the little station closed for good.", "caps": "and the little station closed for *good.", "gap": 0.55 },
+    { "text": "Sometimes the truth isn't a miracle,", "caps": "Sometimes the truth isn't a *miracle," },
+    { "text": "just a girl, a train, and a goodbye.", "caps": "just a *girl, a *train, and a *goodbye." }
+  ]
+}
