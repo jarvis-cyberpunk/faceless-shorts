@@ -1,0 +1,79 @@
+{
+ "duration": 46.922,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In 1945, Percy Spencer was testing radar parts at Raytheon.",
+   "start": 0.5,
+   "end": 5.755
+  },
+  {
+   "i": 1,
+   "text": "He had left school at twelve to work in a mill.",
+   "start": 6.075,
+   "end": 8.351
+  },
+  {
+   "i": 2,
+   "text": "One day, he stood beside a magnetron, the tube that powers radar.",
+   "start": 8.671,
+   "end": 12.977
+  },
+  {
+   "i": 3,
+   "text": "The candy bar in his pocket had melted.",
+   "start": 13.297,
+   "end": 15.616
+  },
+  {
+   "i": 4,
+   "text": "Most people would shrug. Percy got curious.",
+   "start": 15.936,
+   "end": 18.806
+  },
+  {
+   "i": 5,
+   "text": "He held popcorn kernels near the tube.",
+   "start": 19.126,
+   "end": 21.469
+  },
+  {
+   "i": 6,
+   "text": "They popped all over the lab.",
+   "start": 21.789,
+   "end": 23.34
+  },
+  {
+   "i": 7,
+   "text": "Next, he tried an egg. It shook, then exploded.",
+   "start": 23.66,
+   "end": 26.726
+  },
+  {
+   "i": 8,
+   "text": "The waves were heating the food itself.",
+   "start": 27.046,
+   "end": 29.111
+  },
+  {
+   "i": 9,
+   "text": "In 1947, Raytheon sold the first microwave oven, the Radarange.",
+   "start": 29.431,
+   "end": 35.327
+  },
+  {
+   "i": 10,
+   "text": "It was nearly six feet tall and weighed about 750 pounds.",
+   "start": 35.647,
+   "end": 40.061
+  },
+  {
+   "i": 11,
+   "text": "Today, there's one in almost every kitchen. Thanks, melted candy bar.",
+   "start": 40.381,
+   "end": 45.002
+  }
+ ]
+}

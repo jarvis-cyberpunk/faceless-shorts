@@ -1,0 +1,308 @@
+{
+ "title": "Careful, the Floor Is Wet",
+ "kind": "comedy skit (dialogue, no narrator)",
+ "voice": "af_bella",
+ "voices": {
+  "maya": "af_bella",
+  "jo": "bf_emma",
+  "sam": "am_puck"
+ },
+ "speakers": {
+  "maya": {
+   "name": "MAYA",
+   "color": "#FF8FB1"
+  },
+  "jo": {
+   "name": "JO",
+   "color": "#F2C14E"
+  },
+  "sam": {
+   "name": "SAM",
+   "color": "#7FD99A"
+  }
+ },
+ "speed": 1.0,
+ "lead": 1.0,
+ "outro": 3.0,
+ "gap": 0.45,
+ "music": "bed",
+ "cast": {
+  "seed": 23,
+  "roles": {
+   "maya": {
+    "gender": "f",
+    "age": "adult",
+    "race": "african",
+    "hair": "long01",
+    "top": "punkduck_v_neck_top",
+    "tint": {
+     "top": "#D9457A"
+    },
+    "bottom": "punkduck_female_tight_jeans",
+    "hairColor": "#3A2418"
+   },
+   "jo": {
+    "gender": "f",
+    "age": "adult",
+    "race": "asian",
+    "top": "toigo_basic_tucked_t-shirt",
+    "tint": {
+     "top": "#E0B04A"
+    },
+    "hair": "o4saken_curly01",
+    "bottom": "elvs_jeans_straight_leg"
+   },
+   "sam": {
+    "gender": "m",
+    "age": "adult",
+    "race": "caucasian",
+    "top": "namuhekam_male_polo_shirt",
+    "tint": {
+     "top": "#2F8F5B"
+    },
+    "bottom": "punkduck_male_classic_jeans",
+    "height": 0.5
+   }
+  }
+ },
+ "stage": {
+  "shop": {
+   "maya": {
+    "at": [
+     -0.75,
+     1.95
+    ],
+    "ry": 95,
+    "do": "idle"
+   },
+   "jo": {
+    "at": [
+     -1.35,
+     2.4
+    ],
+    "ry": 100,
+    "do": "idle"
+   },
+   "sam": {
+    "at": [
+     3.05,
+     1.4
+    ],
+    "ry": -90,
+    "do": "idle"
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "sam",
+   "text": "Careful! I just mopped. The floor is really wet.",
+   "caps": "*Careful! | I just *mopped. | The floor is | really *wet.",
+   "act": [
+    {
+     "who": "sam",
+     "do": "point",
+     "on": "floor",
+     "dur": 1.3,
+     "faceTo": "maya"
+    },
+    {
+     "who": "maya",
+     "face": "neutral",
+     "lookAt": "sam",
+     "on": "Careful"
+    }
+   ]
+  },
+  {
+   "who": "jo",
+   "text": "There's literally a sign.",
+   "caps": "There's *literally | a *sign.",
+   "act": [
+    {
+     "who": "jo",
+     "do": "point",
+     "on": "literally",
+     "dur": 1.4,
+     "faceTo": [
+      -0.8,
+      2.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "maya",
+   "text": "Relax. I've been walking my whole life.",
+   "caps": "*Relax. | I've been *walking | my whole *life.",
+   "act": [
+    {
+     "who": "maya",
+     "do": "akimbo",
+     "on": "Relax",
+     "face": "smug",
+     "faceTo": "sam",
+     "dur": 0.9
+    },
+    {
+     "who": "maya",
+     "do": "walk",
+     "on": "walking",
+     "to": [
+      1.3,
+      1.75
+     ]
+    },
+    {
+     "who": "jo",
+     "do": "eyeRoll",
+     "on": "whole"
+    }
+   ]
+  },
+  {
+   "who": "maya",
+   "text": "Whoa!",
+   "gap": 2.3,
+   "act": [
+    {
+     "who": "maya",
+     "do": "slip",
+     "at": -0.3
+    }
+   ]
+  },
+  {
+   "who": "jo",
+   "text": "Your whole life, huh?",
+   "caps": "Your *whole | *life, huh?",
+   "act": [
+    {
+     "who": "jo",
+     "do": "laugh",
+     "dur": 4.0,
+     "faceTo": "maya",
+     "at": -2.3
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "who": "maya",
+   "text": "The floor moved. I saw it.",
+   "caps": "The floor | *moved. | I *saw it.",
+   "act": [
+    {
+     "who": "maya",
+     "face": "confused",
+     "on": "floor",
+     "dur": 2.2
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "who": "sam",
+   "text": "Okay. It's easy.",
+   "caps": "*Okay. | It's *easy.",
+   "act": [
+    {
+     "who": "sam",
+     "do": "walk",
+     "at": -0.2,
+     "to": [
+      3.05,
+      2.75
+     ]
+    },
+    {
+     "who": "sam",
+     "do": "walk",
+     "at": 1.3,
+     "to": [
+      2.05,
+      2.75
+     ]
+    }
+   ],
+   "gap": 1.5
+  },
+  {
+   "who": "sam",
+   "text": "You just walk slowly. Like this.",
+   "caps": "You just | walk *slowly. | Like *this.",
+   "act": [
+    {
+     "who": "sam",
+     "do": "tiptoe",
+     "on": "You",
+     "to": [
+      1.25,
+      2.75
+     ]
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "who": "sam",
+   "text": "Nope!",
+   "gap": 1.6,
+   "act": [
+    {
+     "who": "sam",
+     "do": "slip",
+     "at": -0.12
+    },
+    {
+     "who": "jo",
+     "do": "doubleTake",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "who": "jo",
+   "text": "I'll just wait outside.",
+   "caps": "I'll just | wait *outside.",
+   "act": [
+    {
+     "who": "jo",
+     "do": "tiptoe",
+     "on": "wait",
+     "to": [
+      -2.4,
+      4.3
+     ]
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "who": "maya",
+   "text": "Great floor, by the way.",
+   "caps": "*Great floor, | by the way.",
+   "act": [
+    {
+     "who": "maya",
+     "face": "smug",
+     "on": "Great",
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Thanks. I mopped it myself.",
+   "caps": "*Thanks. | I mopped it | *myself.",
+   "act": [
+    {
+     "who": "sam",
+     "face": "happy",
+     "on": "Thanks",
+     "dur": 3
+    }
+   ]
+  }
+ ]
+}

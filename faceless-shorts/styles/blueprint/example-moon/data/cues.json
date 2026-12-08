@@ -1,0 +1,335 @@
+{
+ "duration": 95.409,
+ "cues": [
+  {
+   "t": 0.15,
+   "type": "scribble",
+   "gain": 0.35,
+   "dur": 1.8
+  },
+  {
+   "t": 2.72,
+   "type": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 3.6,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 5.36,
+   "type": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 6.46,
+   "type": "scribble",
+   "gain": 0.3,
+   "dur": 0.9
+  },
+  {
+   "t": 7.52,
+   "type": "slide",
+   "gain": 0.3,
+   "dur": 0.6
+  },
+  {
+   "t": 10.4,
+   "type": "stamp",
+   "gain": 0.45
+  },
+  {
+   "t": 11.972999999999999,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 13.3,
+   "type": "bubbles",
+   "gain": 0.3,
+   "dur": 1.2
+  },
+  {
+   "t": 14.48,
+   "type": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 15.72,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 17.22,
+   "type": "tock",
+   "gain": 0.3
+  },
+  {
+   "t": 17.733999999999998,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 18.22,
+   "type": "tock",
+   "gain": 0.25
+  },
+  {
+   "t": 19.16,
+   "type": "sizzle",
+   "gain": 0.4,
+   "dur": 5
+  },
+  {
+   "t": 21.36,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 23.7,
+   "type": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 24.7,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 24.8,
+   "type": "sizzle",
+   "gain": 0.5,
+   "dur": 3
+  },
+  {
+   "t": 25.022,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 25.72,
+   "type": "scribble",
+   "gain": 0.3,
+   "dur": 0.8
+  },
+  {
+   "t": 26.46,
+   "type": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 27.32,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 27.82,
+   "type": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 30.405,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 31.2,
+   "type": "zip",
+   "gain": 0.35
+  },
+  {
+   "t": 34.94,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 35.46,
+   "type": "zip",
+   "gain": 0.4
+  },
+  {
+   "t": 37.519999999999996,
+   "type": "slide",
+   "gain": 0.3,
+   "dur": 3
+  },
+  {
+   "t": 40.92,
+   "type": "pop",
+   "gain": 0.45
+  },
+  {
+   "t": 43.98,
+   "type": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 44.46,
+   "type": "sparkle",
+   "gain": 0.35
+  },
+  {
+   "t": 47.02,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 47.385,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 48.44,
+   "type": "sizzle",
+   "gain": 0.45,
+   "dur": 2
+  },
+  {
+   "t": 50.66,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 53.379999999999995,
+   "type": "zip",
+   "gain": 0.35
+  },
+  {
+   "t": 55.12,
+   "type": "slide",
+   "gain": 0.3,
+   "dur": 0.6
+  },
+  {
+   "t": 58.34,
+   "type": "tock",
+   "gain": 0.3
+  },
+  {
+   "t": 58.64,
+   "type": "tock",
+   "gain": 0.3
+  },
+  {
+   "t": 58.72,
+   "type": "tock",
+   "gain": 0.3
+  },
+  {
+   "t": 60.68,
+   "type": "slam",
+   "gain": 0.4
+  },
+  {
+   "t": 61.64,
+   "type": "sparkle",
+   "gain": 0.4
+  },
+  {
+   "t": 63.019999999999996,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 63.067,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 64.76,
+   "type": "sizzle",
+   "gain": 0.45,
+   "dur": 3.4
+  },
+  {
+   "t": 67.92,
+   "type": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 69.06,
+   "type": "sparkle",
+   "gain": 0.4
+  },
+  {
+   "t": 70.175,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 71.46,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 73.23,
+   "type": "stamp",
+   "gain": 0.5
+  },
+  {
+   "t": 74.18,
+   "type": "scribble",
+   "gain": 0.3,
+   "dur": 0.6
+  },
+  {
+   "t": 74.86,
+   "type": "slam",
+   "gain": 0.45
+  },
+  {
+   "t": 77.2,
+   "type": "zip",
+   "gain": 0.3
+  },
+  {
+   "t": 78.68,
+   "type": "sizzle",
+   "gain": 0.4,
+   "dur": 9.939999999999998
+  },
+  {
+   "t": 81.41699999999999,
+   "type": "whoosh",
+   "gain": 0.3
+  },
+  {
+   "t": 83.76,
+   "type": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 86.44,
+   "type": "alarm",
+   "gain": 0.2,
+   "dur": 1.2
+  },
+  {
+   "t": 88.62,
+   "type": "thud",
+   "gain": 0.4
+  },
+  {
+   "t": 90.9,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 91.30000000000001,
+   "type": "scribble",
+   "gain": 0.25,
+   "dur": 0.6
+  },
+  {
+   "t": 91.82,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 92.56,
+   "type": "stamp",
+   "gain": 0.7
+  }
+ ]
+}

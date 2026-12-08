@@ -1,0 +1,35 @@
+{
+  "title": "Where Did 10,000 Steps Come From?",
+  "series": "The Breakdown",
+  "episode": "EP. 02 / 10,000 Steps",
+  "handle": "",
+  "theme": "midnight",
+  "themeOptions": {},
+  "accent": "",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.45,
+  "outro": 1.1,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "Paluch AE et al., 'Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts', The Lancet Public Health 2022;7(3):e219-e228 (47,471 adults; the benefit levels off at about 6,000-8,000 steps a day for adults 60 and over, and about 8,000-10,000 for adults under 60)",
+    "Tudor-Locke C, Bassett DR, 'How many steps/day are enough?', Sports Medicine 2004;34(1):1-8 (the 10,000 figure traces to Japanese pedometers marketed in the 1960s as 'manpo-kei', the '10,000 steps meter')"
+  ],
+  "lines": [
+    { "text": "Ten thousand steps a day.", "caps": "Ten thousand steps | a *day." },
+    { "text": "Everyone treats it like a doctor's rule,", "caps": "Everyone treats it | like a *doctor's rule," },
+    { "text": "but where did that number actually come from?", "caps": "but where did | that *number | actually come from?" },
+    { "text": "Not from a lab, but from a pedometer", "caps": "Not from a *lab, | but from a *pedometer" },
+    { "text": "sold in Japan in nineteen sixty-five,", "caps": "sold in *Japan | in *1965," },
+    { "text": "called the manpo-kei, literally, the ten thousand step meter.", "caps": "called the *manpo-kei, | literally, | the ten thousand | step *meter." },
+    { "text": "Catchy number, great for sales.", "caps": "Catchy number, | great for *sales." },
+    { "text": "So what does the science actually say?", "caps": "So what does | the *science | actually say?" },
+    { "text": "A twenty twenty-two review pooled fifteen studies,", "caps": "A *2022 review | pooled *15 studies," },
+    { "text": "and the benefit kept rising, then flattened out.", "caps": "and the benefit | kept *rising, | then *flattened out." },
+    { "text": "Over sixty? It levels off around six to eight thousand steps.", "caps": "Over *sixty? | It levels off | around *6 to 8 thousand | steps." },
+    { "text": "Under sixty? Around eight to ten thousand.", "caps": "Under *sixty? | Around *8 to 10 thousand." },
+    { "text": "So ten thousand isn't wrong. It's just marketing.", "caps": "So ten thousand | isn't *wrong. | It's just *marketing." },
+    { "text": "The real rule? Every extra step counts.", "caps": "The real *rule? | Every extra step | *counts." }
+  ]
+}

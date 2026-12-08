@@ -1,0 +1,40 @@
+{
+  "title": "A Promise Kept in Marble",
+  "theme": "mughal",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 2.4,
+  "gap": 0.32,
+  "music": "bed",
+  "pronounce": {
+    "Jahan": "dʒəhˈɑːn",
+    "Mumtaz": "mʊmtˈɑːz",
+    "Makrana": "məkɹˈɑːnə",
+    "Yamuna": "jˈʌmʊnɑː",
+    "Agra": "ˈɑːɡɹə",
+    "Mughal": "mˈuːɡəl"
+  },
+  "sources": [
+    "Mumtaz Mahal died in Burhanpur in June 1631 giving birth to her fourteenth child; Shah Jahan began the tomb at Agra the next year (Encyclopaedia Britannica, 'Taj Mahal' and 'Mumtaz Mahal')",
+    "About 20,000 workers from across the Mughal empire, Persia, the Ottoman empire and Central Asia; more than 1,000 elephants carried materials; white marble from Makrana, Rajasthan, about 400 km (250 miles) away (Wikipedia, 'Taj Mahal'; UNESCO World Heritage listing 252)",
+    "Pietra dura (parchin kari) inlay uses up to 28 kinds of precious and semi-precious stones; the calligraphy on the great arches grows larger with height so it reads the same size from below (Wikipedia, 'Taj Mahal', Exterior decoration)",
+    "Built about 1632-1653 (22 years) on the Yamuna; Aurangzeb took power in 1658 and kept Shah Jahan in Agra Fort until his death in 1666; he was laid beside Mumtaz Mahal in the tomb (Britannica, 'Shah Jahan')",
+    "Millions of visitors a year: about 6-8 million before 2020 (Archaeological Survey of India figures, reported by the Times of India)"
+  ],
+  "lines": [
+    { "text": "In 1631, the Mughal emperor Shah Jahan lost his beloved wife, Mumtaz Mahal.", "caps": "In *1631, the Mughal emperor *Shah *Jahan lost his beloved wife, *Mumtaz *Mahal." },
+    { "text": "She died giving birth to their fourteenth child.", "caps": "She died giving birth to their *fourteenth child." },
+    { "text": "Heartbroken, he promised her a tomb the world had never seen.", "caps": "Heartbroken, he *promised her a tomb the world had *never *seen." },
+    { "text": "20,000 workers came, from across the empire and beyond.", "caps": "*20,000 *workers came, from across the empire and beyond." },
+    { "text": "A thousand elephants hauled white marble from Makrana, 250 miles away.", "caps": "A *thousand *elephants hauled white *marble from *Makrana, *250 *miles away." },
+    { "text": "Carvers cut flowers into the marble, and filled them with 28 kinds of gems.", "caps": "Carvers cut *flowers into the marble, and filled them with *28 kinds of *gems." },
+    { "text": "On the great arch, the letters grow bigger as they rise, so from the ground they all look the same size.", "caps": "On the great *arch, the letters grow *bigger as they rise, so from the ground they all look the *same *size." },
+    { "text": "For 22 years, the white dome rose beside the Yamuna river.", "caps": "For *22 *years, the white *dome rose beside the *Yamuna river." },
+    { "text": "But his own son, Aurangzeb, seized the throne and locked him in Agra Fort.", "caps": "But his own son, *Aurangzeb, seized the *throne and *locked him in *Agra *Fort." },
+    { "text": "For eight years, he watched the Taj from his window.", "caps": "For *eight *years, he watched the *Taj from his window." },
+    { "text": "When he died, they laid him beside Mumtaz.", "caps": "When he died, they laid him *beside *Mumtaz." },
+    { "text": "Today, millions of people come every year to see it.", "caps": "Today, *millions of people come every year to see it." },
+    { "text": "A promise, kept in marble.", "caps": "A *promise, kept in *marble." }
+  ]
+}

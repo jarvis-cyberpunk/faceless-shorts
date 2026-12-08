@@ -1,0 +1,30 @@
+{
+  "title": "Why Hot Tea Goes Cold So Fast",
+  "theme": "hatch",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 2.0,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "HyperPhysics (Georgia State University), 'Evaporative cooling' (the fastest molecules escape from the surface, so the average energy, and the temperature, of the liquid left behind drops)",
+    "Encyclopaedia Britannica, 'evaporation' and 'heat transfer' (a hot drink loses heat by evaporation, by conduction into the cup and whatever touches it, and by convection and radiation into the air; moving air carries away the humid layer so evaporation speeds up)",
+    "Encyclopaedia Britannica, 'surface area' / evaporation rate (evaporation happens at the surface, so a wide shallow saucer cools faster than a deep cup; a lid stops vapour escaping and keeps the heat in)"
+  ],
+  "lines": [
+    { "text": "Why does hot tea go cold so fast?", "caps": "Why does hot *tea go *cold so fast?" },
+    { "text": "Your tea is made of tiny bits that never sit still.", "caps": "Your tea is made of *tiny bits that never sit *still." },
+    { "text": "The hotter it is, the faster they jiggle.", "caps": "The *hotter it is, the *faster they jiggle." },
+    { "text": "The fastest ones jump right out of the top, as steam.", "caps": "The fastest ones *jump right out of the top, as *steam." },
+    { "text": "And every bit that leaves takes some heat away with it.", "caps": "And every bit that leaves takes some *heat away with it." },
+    { "text": "The cup leaks heat too, into the air and into your hands.", "caps": "The *cup leaks heat too, into the *air and into your *hands." },
+    { "text": "When you blow on it, you push the warm, wet air away,", "caps": "When you *blow on it, you push the warm, wet air *away," },
+    { "text": "so even more steam can escape.", "caps": "so even *more steam can *escape." },
+    { "text": "Pour it into a saucer, and it cools faster still:", "caps": "Pour it into a *saucer, and it cools *faster still:" },
+    { "text": "more surface, more steam.", "caps": "more *surface, more *steam." },
+    { "text": "Want it to stay hot? Put a lid on it.", "caps": "Want it to stay *hot? Put a *lid on it." },
+    { "text": "The steam can't get out, so the heat stays in.", "caps": "The steam can't get *out, so the heat *stays in." },
+    { "text": "Or just drink it now. Tea waits for no one.", "caps": "Or just *drink it now. Tea waits for *no one." }
+  ]
+}

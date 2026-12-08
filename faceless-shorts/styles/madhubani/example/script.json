@@ -1,0 +1,28 @@
+{
+  "title": "The Earthquake That Revealed Madhubani",
+  "theme": "bharni",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 2.0,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "W. G. Archer, 'Maithil Painting', Marg vol. 3 no. 3 (1949): Archer, a British officer, saw the wall paintings in house interiors exposed by the 15 January 1934 Bihar-Nepal earthquake and photographed them",
+    "Encyclopaedia Britannica / Government of Bihar, 'Madhubani painting' (Mithila wall and floor painting by women for weddings and festivals; the 1966-68 drought and the All India Handicrafts Board encouraging painting on paper for income)",
+    "Padma Shri awards list, Ministry of Home Affairs (Jagdamba Devi, 1975, the first Mithila painter to receive it); Indian Railways (Madhubani station and Bihar Sampark Kranti Express painted in Mithila art)"
+  ],
+  "lines": [
+    { "text": "In 1934, a huge earthquake shook Bihar, and the walls of thousands of homes cracked open.", "caps": "In *1934, a huge *earthquake shook Bihar, and the walls of thousands of homes *cracked open." },
+    { "text": "A British officer, William Archer, walked through the ruins, and stopped.", "caps": "A British officer, William *Archer, walked through the ruins, and *stopped." },
+    { "text": "Inside the broken houses, the walls were covered in paintings.", "caps": "Inside the broken houses, the walls were covered in *paintings." },
+    { "text": "Fish, peacocks, suns and gods, drawn in bold black lines and bright colours.", "caps": "*Fish, *peacocks, *suns and *gods, drawn in bold black lines and bright colours." },
+    { "text": "For centuries, women in Mithila had painted them for weddings and festivals, then let the rains wash them away.", "caps": "For centuries, *women in Mithila had painted them for *weddings and festivals, then let the *rains wash them away." },
+    { "text": "Archer photographed them, and the outside world saw them for the first time.", "caps": "Archer *photographed them, and the outside *world saw them for the first time." },
+    { "text": "Then, in the 1960s, a terrible drought hit. Crops failed, and families went hungry.", "caps": "Then, in the *1960s, a terrible *drought hit. Crops *failed, and families went *hungry." },
+    { "text": "So the women did something new. They moved their paintings from mud walls to paper, and sold them.", "caps": "So the women did something *new. They moved their paintings from mud walls to *paper, and *sold them." },
+    { "text": "In 1975, Jagdamba Devi became the first Madhubani artist to win the Padma Shri.", "caps": "In *1975, Jagdamba Devi became the *first Madhubani artist to win the *Padma *Shri." },
+    { "text": "Today, these paintings cover railway stations, and even trains.", "caps": "Today, these paintings cover railway *stations, and even *trains." },
+    { "text": "And it all began with a wall that an earthquake broke open.", "caps": "And it all began with a *wall that an earthquake broke *open." }
+  ]
+}

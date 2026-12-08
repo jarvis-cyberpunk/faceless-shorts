@@ -1,0 +1,85 @@
+{
+ "duration": 40.691,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Why does hot tea go cold so fast?",
+   "start": 0.5,
+   "end": 2.844
+  },
+  {
+   "i": 1,
+   "text": "Your tea is made of tiny bits that never sit still.",
+   "start": 3.144,
+   "end": 6.211
+  },
+  {
+   "i": 2,
+   "text": "The hotter it is, the faster they jiggle.",
+   "start": 6.511,
+   "end": 9.085
+  },
+  {
+   "i": 3,
+   "text": "The fastest ones jump right out of the top, as steam.",
+   "start": 9.385,
+   "end": 12.59
+  },
+  {
+   "i": 4,
+   "text": "And every bit that leaves takes some heat away with it.",
+   "start": 12.89,
+   "end": 15.637
+  },
+  {
+   "i": 5,
+   "text": "The cup leaks heat too, into the air and into your hands.",
+   "start": 15.938,
+   "end": 19.418
+  },
+  {
+   "i": 6,
+   "text": "When you blow on it, you push the warm, wet air away,",
+   "start": 19.718,
+   "end": 22.858
+  },
+  {
+   "i": 7,
+   "text": "so even more steam can escape.",
+   "start": 23.228,
+   "end": 25.088
+  },
+  {
+   "i": 8,
+   "text": "Pour it into a saucer, and it cools faster still:",
+   "start": 25.388,
+   "end": 28.018
+  },
+  {
+   "i": 9,
+   "text": "more surface, more steam.",
+   "start": 28.458,
+   "end": 29.989
+  },
+  {
+   "i": 10,
+   "text": "Want it to stay hot? Put a lid on it.",
+   "start": 30.289,
+   "end": 32.522
+  },
+  {
+   "i": 11,
+   "text": "The steam can't get out, so the heat stays in.",
+   "start": 32.822,
+   "end": 35.502
+  },
+  {
+   "i": 12,
+   "text": "Or just drink it now. Tea waits for no one.",
+   "start": 35.802,
+   "end": 38.391
+  }
+ ]
+}

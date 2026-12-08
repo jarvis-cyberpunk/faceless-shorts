@@ -1,0 +1,97 @@
+{
+ "duration": 95.409,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "How do you fly a rocket all the way to the Moon, and land on it?",
+   "start": 0.5,
+   "end": 4.231
+  },
+  {
+   "i": 1,
+   "text": "It starts with a giant. The Saturn Five stood 110 meters tall and weighed almost 3,000 tonnes.",
+   "start": 4.531,
+   "end": 11.973
+  },
+  {
+   "i": 2,
+   "text": "Most of that weight is fuel. Its engines burned about 13 tonnes of it every second.",
+   "start": 12.273,
+   "end": 17.734
+  },
+  {
+   "i": 3,
+   "text": "A rocket works by pushing. It throws hot gas down at huge speed, and the gas pushes the rocket up.",
+   "start": 18.034,
+   "end": 25.022
+  },
+  {
+   "i": 4,
+   "text": "As each stage runs dry, it's dropped, so the engines never haul empty tanks.",
+   "start": 25.322,
+   "end": 30.505
+  },
+  {
+   "i": 5,
+   "text": "But going up isn't the hard part. To stay in space, you have to go sideways, fast.",
+   "start": 30.805,
+   "end": 36.145
+  },
+  {
+   "i": 6,
+   "text": "So the rocket slowly tilts over, until it's racing along at 28,000 kilometers per hour.",
+   "start": 36.445,
+   "end": 42.749
+  },
+  {
+   "i": 7,
+   "text": "At that speed, you're falling around the Earth instead of into it. That's an orbit.",
+   "start": 43.049,
+   "end": 47.485
+  },
+  {
+   "i": 8,
+   "text": "Then one more burn pushes you to almost 40,000 kilometers per hour, fast enough to head for the Moon.",
+   "start": 47.785,
+   "end": 54.338
+  },
+  {
+   "i": 9,
+   "text": "The trip is 384,000 kilometers and takes three days. And you don't aim at the Moon. You aim at where it will be.",
+   "start": 54.638,
+   "end": 63.067
+  },
+  {
+   "i": 10,
+   "text": "When you arrive, you fire the engine against your direction of travel, to slow down and get caught in lunar orbit.",
+   "start": 63.367,
+   "end": 70.275
+  },
+  {
+   "i": 11,
+   "text": "Now the lander separates. The Moon has no air, so parachutes are useless.",
+   "start": 70.575,
+   "end": 75.486
+  },
+  {
+   "i": 12,
+   "text": "The only way down is to point the engine at the ground and fire it, slowing the fall all the way.",
+   "start": 75.786,
+   "end": 81.517
+  },
+  {
+   "i": 13,
+   "text": "Just before touchdown, long probes under the legs touch the dust, a light flashes, and the engine shuts off.",
+   "start": 81.817,
+   "end": 89.075
+  },
+  {
+   "i": 14,
+   "text": "Three days, one gentle bump, and you're standing on the Moon.",
+   "start": 89.375,
+   "end": 92.908
+  }
+ ]
+}

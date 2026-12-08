@@ -1,0 +1,289 @@
+{
+ "duration": 162.601,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "If you lay a plank across two logs, sit on it, and push off, you have a bicycle.",
+   "start": 0.4,
+   "end": 5.427
+  },
+  {
+   "i": 1,
+   "text": "It rolls about a metre, and the back log shoots out from under you.",
+   "start": 5.747,
+   "end": 9.696
+  },
+  {
+   "i": 2,
+   "text": "So, you cut two thin slices off the end of a log,",
+   "start": 9.976,
+   "end": 13.136
+  },
+  {
+   "i": 3,
+   "text": "and push a stick through the middle of each one.",
+   "start": 13.636,
+   "end": 15.846
+  },
+  {
+   "i": 4,
+   "text": "Now the wheels come with you.",
+   "start": 16.166,
+   "end": 17.624
+  },
+  {
+   "i": 5,
+   "text": "Put one behind the other, under a wooden beam,",
+   "start": 17.944,
+   "end": 20.94
+  },
+  {
+   "i": 6,
+   "text": "sit on it like a horse, push the ground with your feet, and you glide.",
+   "start": 20.94,
+   "end": 24.97
+  },
+  {
+   "i": 7,
+   "text": "But the front wheel is stuck pointing straight,",
+   "start": 25.29,
+   "end": 27.49
+  },
+  {
+   "i": 8,
+   "text": "and the first corner puts you in a hedge.",
+   "start": 28.0,
+   "end": 30.102
+  },
+  {
+   "i": 9,
+   "text": "So, you hinge the front wheel and give it a handle.",
+   "start": 30.422,
+   "end": 33.39
+  },
+  {
+   "i": 10,
+   "text": "This is the running machine, from eighteen seventeen.",
+   "start": 33.71,
+   "end": 36.871
+  },
+  {
+   "i": 11,
+   "text": "But your legs still do all the work.",
+   "start": 37.271,
+   "end": 39.193
+  },
+  {
+   "i": 12,
+   "text": "You're just walking faster.",
+   "start": 39.513,
+   "end": 40.944
+  },
+  {
+   "i": 13,
+   "text": "So, you bolt two cranks onto the front wheel, and pedal.",
+   "start": 41.264,
+   "end": 44.545
+  },
+  {
+   "i": 14,
+   "text": "But one turn of the pedals is one turn of the wheel,",
+   "start": 44.865,
+   "end": 47.525
+  },
+  {
+   "i": 15,
+   "text": "and however hard you pedal, you barely beat a jogger.",
+   "start": 48.005,
+   "end": 51.29
+  },
+  {
+   "i": 16,
+   "text": "So, you make the front wheel huge.",
+   "start": 51.61,
+   "end": 53.465
+  },
+  {
+   "i": 17,
+   "text": "A wheel this big rolls almost five metres for every turn of your feet.",
+   "start": 53.785,
+   "end": 58.037
+  },
+  {
+   "i": 18,
+   "text": "This is the penny-farthing.",
+   "start": 58.357,
+   "end": 59.917
+  },
+  {
+   "i": 19,
+   "text": "But now you're sitting a metre and a half up,",
+   "start": 60.317,
+   "end": 62.327
+  },
+  {
+   "i": 20,
+   "text": "and one stone in the road throws you over the handlebars, head first.",
+   "start": 62.857,
+   "end": 66.926
+  },
+  {
+   "i": 21,
+   "text": "So, you shrink the wheels back down, and put the pedals in the middle.",
+   "start": 67.246,
+   "end": 71.062
+  },
+  {
+   "i": 22,
+   "text": "A chain runs from a big gear at your feet to a small one on the back wheel.",
+   "start": 71.382,
+   "end": 75.929
+  },
+  {
+   "i": 23,
+   "text": "Now one turn of the pedals spins the wheel nearly three times.",
+   "start": 76.249,
+   "end": 79.912
+  },
+  {
+   "i": 24,
+   "text": "Giant-wheel speed, and your feet still touch the ground.",
+   "start": 80.232,
+   "end": 83.579
+  },
+  {
+   "i": 25,
+   "text": "This is the safety bicycle.",
+   "start": 83.899,
+   "end": 85.737
+  },
+  {
+   "i": 26,
+   "text": "But the tyres are hard, solid rubber,",
+   "start": 86.137,
+   "end": 88.527
+  },
+  {
+   "i": 27,
+   "text": "and on cobblestones, every bump goes straight up your spine.",
+   "start": 88.917,
+   "end": 92.534
+  },
+  {
+   "i": 28,
+   "text": "So, you wrap each wheel in a rubber tube, and pump it full of air.",
+   "start": 92.854,
+   "end": 96.478
+  },
+  {
+   "i": 29,
+   "text": "The air squashes, and soaks up the bump before it reaches you.",
+   "start": 96.798,
+   "end": 100.409
+  },
+  {
+   "i": 30,
+   "text": "But downhill, the pedals spin with the wheel, faster than your legs can follow.",
+   "start": 100.729,
+   "end": 105.243
+  },
+  {
+   "i": 31,
+   "text": "So, you hide a tiny ratchet inside the back hub.",
+   "start": 105.564,
+   "end": 108.581
+  },
+  {
+   "i": 32,
+   "text": "Pedal, and it grabs. Stop, and it clicks, and you coast.",
+   "start": 108.901,
+   "end": 112.209
+  },
+  {
+   "i": 33,
+   "text": "But uphill, that one gear is far too hard to push.",
+   "start": 112.529,
+   "end": 115.491
+  },
+  {
+   "i": 34,
+   "text": "So, you stack more gears on the back wheel,",
+   "start": 115.811,
+   "end": 118.111
+  },
+  {
+   "i": 35,
+   "text": "and a little arm shoves the chain from one to the next.",
+   "start": 118.601,
+   "end": 121.496
+  },
+  {
+   "i": 36,
+   "text": "Big gear for the hill, small gear for the flat.",
+   "start": 121.816,
+   "end": 124.602
+  },
+  {
+   "i": 37,
+   "text": "But you're still the engine, and a long hill still wins.",
+   "start": 124.922,
+   "end": 128.029
+  },
+  {
+   "i": 38,
+   "text": "So, you put an electric motor inside the back hub,",
+   "start": 128.349,
+   "end": 131.179
+  },
+  {
+   "i": 39,
+   "text": "and a battery inside the frame.",
+   "start": 131.659,
+   "end": 133.408
+  },
+  {
+   "i": 40,
+   "text": "A sensor feels how hard you push, and the motor pushes with you.",
+   "start": 133.728,
+   "end": 137.49
+  },
+  {
+   "i": 41,
+   "text": "This is the electric bike.",
+   "start": 137.81,
+   "end": 139.395
+  },
+  {
+   "i": 42,
+   "text": "So after two hundred years of fixes, why does a bike stay up at all?",
+   "start": 139.895,
+   "end": 144.185
+  },
+  {
+   "i": 43,
+   "text": "For over a century, nobody could fully explain it.",
+   "start": 144.505,
+   "end": 147.648
+  },
+  {
+   "i": 44,
+   "text": "In twenty eleven, scientists built a bike that cancelled out both famous explanations,",
+   "start": 147.968,
+   "end": 153.478
+  },
+  {
+   "i": 45,
+   "text": "and it still balanced itself.",
+   "start": 153.938,
+   "end": 155.575
+  },
+  {
+   "i": 46,
+   "text": "We built it, piece by piece, and we still don't fully know why it works.",
+   "start": 155.895,
+   "end": 160.081
+  }
+ ]
+}

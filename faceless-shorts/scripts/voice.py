@@ -1,4 +1,4 @@
-"""Narration for $0 on this computer: Kokoro-82M text-to-speech (Apache-2.0) via kokoro-onnx. No account, no API.
+"""Narration (or dialogue) for $0 on this computer: Kokoro-82M text-to-speech (Apache-2.0) via kokoro-onnx. No account, no API.
 
   scripts/py scripts/voice.py <project>          script.json -> data/narration.wav + data/lines.json (exact line times)
   scripts/py scripts/voice.py --list             voices that narrate well
@@ -11,6 +11,11 @@ in your stomach," / "where acid gets to work on it."). Lines are grouped into wh
 spoken in ONE pass, so the intonation flows naturally; then every cut inside a sentence is found in the audio (snapped
 to the nearest pause, else placed by length). "gap" (on a sentence's last line) = the pause after that sentence.
 Write numbers the way they're SAID. Then run words.py for the word timings.
+Dialogue: give each line a speaker ("who": "maya") and each speaker a voice ("voices": { "maya": "af_bella", "sam": "am_puck" });
+a line can also set its own "voice". A change of voice always ends the sentence, and each speaker is levelled to the same loudness.
+Names said wrong ("Ganesha" as GAYN-shuh)? "pronounce": { "Ganesha": "ɡənˈeɪʃə" } swaps in IPA sounds only for the voice; the
+captions keep the spelling. See what Kokoro hears: k.tokenizer.phonemize("Ganesha", "en-us").
+Pick voices by the person: women af_heart / af_bella / af_nicole / bf_emma, men am_michael / am_puck / am_fenrir / bm_george.
 """
 import argparse, json, os, re, sys, urllib.request
 from pathlib import Path
@@ -30,6 +35,8 @@ GOOD = {
     'bf_emma': 'UK female, calm',
 }
 SR = 24000
+# the sounds people make while acting (laugh, sob, gasp, oof…): vocals.py builds them in each cast member's voice
+DEFAULT_BY_GENDER = {'f': 'af_heart', 'm': 'am_michael'}
 
 
 def ensure_models():
@@ -73,22 +80,34 @@ def main():
     if a.download: return
     if not a.project: ap.error('project folder missing')
     from kokoro_onnx import Kokoro
-    P = Path(a.project); S = json.loads((P / 'script.json').read_text())
+    sys.path.insert(0, str(Path(__file__).parent)); from vocals import build as build_vocals, KINDS
+    P = Path(a.project); S = json.loads((P / 'script.json').read_text(encoding='utf-8'))
     voice = a.voice or S.get('voice', 'am_michael'); speed = a.speed or S.get('speed', 1.0)
     k = Kokoro(str(KDIR / 'kokoro-v1.0.onnx'), str(KDIR / 'voices-v1.0.bin'))
-    lang = 'en-gb' if voice.startswith('b') else 'en-us'
-    say = lambda text: trim(np.asarray(k.create(text, voice=voice, speed=speed, lang=lang)[0], dtype=np.float64))
+    voices = S.get('voices', {})
+    vof = lambda ln: ln.get('voice') or voices.get(ln.get('who')) or voice           # each line's voice (dialogue: by speaker)
+    langof = lambda v: S.get('lang') or {'b': 'en-gb', 'h': 'hi'}.get(v[0], 'en-us')   # Hindi voices: hf_alpha hf_beta hm_omega hm_psi
+    pron = S.get('pronounce') or {}                                                   # { "Parvati": "pˈɑːɹvəti" }: names said right
+    def say(text, v=voice):
+        lang = langof(v)
+        if not pron: return trim(np.asarray(k.create(text, voice=v, speed=speed, lang=lang)[0], dtype=np.float64))
+        ph = k.tokenizer.phonemize(text, lang)
+        for word, target in pron.items():                                             # swap the word's sounds inside the sentence
+            src = k.tokenizer.phonemize(word, lang).strip()
+            if src and src in ph: ph = ph.replace(src, target)
+        return trim(np.asarray(k.create(ph, voice=v, speed=speed, lang=lang, is_phonemes=True)[0], dtype=np.float64))
     # group the lines into whole sentences (a line ending in . ? ! closes one; "break": true forces a close)
     groups, cur = [], []
     for i, ln in enumerate(S['lines']):
         cur.append(i)
-        if re.search(r'[.?!]["\')]*$', ln['text'].strip()) or ln.get('break') or i == len(S['lines']) - 1: groups.append(cur); cur = []
+        if re.search(r'[.?!।]["\')]*$', ln['text'].strip()) or ln.get('break') or i == len(S['lines']) - 1 or vof(S['lines'][i + 1]) != vof(ln): groups.append(cur); cur = []
     out = [np.zeros(int(S.get('lead', 0.4) * SR))]; t = len(out[0]) / SR; lines = [None] * len(S['lines'])
     for g in groups:
-        x = say(' '.join(S['lines'][i]['text'] for i in g))
+        v = vof(S['lines'][g[0]]); x = say(' '.join(S['lines'][i]['text'] for i in g), v)
+        if len(voices) > 1: x = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * 0.12                # level the speakers
         cuts = [0.0]
         if len(g) > 1:                                    # find each cut inside the sentence
-            lens = np.array([len(say(S['lines'][i]['text'])) for i in g], dtype=float)
+            lens = np.array([len(say(S['lines'][i]['text'], v)) for i in g], dtype=float)
             pauses = silences(x)
             for c in np.cumsum(lens)[:-1] / lens.sum() * len(x) / SR:
                 near = [p for p in pauses if abs((p[0] + p[1]) / 2 - c) < 0.4]
@@ -97,7 +116,7 @@ def main():
         n = len(x) / SR
         for j, i in enumerate(g):
             a = 0.0 if j == 0 else cuts[j][1]; b = n if j == len(g) - 1 else cuts[j + 1][0]
-            lines[i] = {'i': i, 'text': S['lines'][i]['text'], 'start': round(t + a, 3), 'end': round(t + b, 3)}
+            lines[i] = {'i': i, 'text': S['lines'][i]['text'], 'start': round(t + a, 3), 'end': round(t + b, 3), **({'who': S['lines'][i]['who']} if S['lines'][i].get('who') else {})}
             print(f'{i:2d} {lines[i]["start"]:6.2f}-{lines[i]["end"]:6.2f}  {S["lines"][i]["text"]}', flush=True)
         gap = np.zeros(int(float(S['lines'][g[-1]].get('gap', S.get('gap', 0.3))) * SR))
         out += [x, gap]; t += (len(x) + len(gap)) / SR
@@ -108,6 +127,19 @@ def main():
     dur = len(y) / SR
     (P / 'data/lines.json').write_text(json.dumps({'duration': round(dur, 3), 'voice': voice, 'speed': speed, 'lines': lines}, indent=1))
     print(f'data/narration.wav ({dur:.2f} s, {voice} x{speed}) + data/lines.json. Next: words.py')
+    # vocals: laughs, sobs, gasps, oofs… in each cast member's own voice
+    roles = (S.get('cast') or {}).get('roles') or {}
+    if roles and S.get('vocals', True):
+        vd = P / 'data/vocals'; vd.mkdir(parents=True, exist_ok=True); n = 0
+        for role, spec in roles.items():
+            if spec.get('as'): continue                                  # an outfit variant speaks with the first role's voice
+            v = voices.get(role) or DEFAULT_BY_GENDER.get(spec.get('gender', 'f'), voice)
+            S2 = build_vocals(k, v, langof(v), female=spec.get('gender', 'f') == 'f')
+            for kind, x in S2.items(): wavfile.write(vd / f'{role}-{kind}.wav', SR, (x * 32767).astype(np.int16)); n += 1
+            for r2, s2 in roles.items():                                  # outfit variants share the files
+                if s2.get('as') == role:
+                    for kind in S2: (vd / f'{r2}-{kind}.wav').write_bytes((vd / f'{role}-{kind}.wav').read_bytes())
+        print(f'data/vocals/: {n} sounds ({len(KINDS)} kinds x {len([r for r in roles.values() if not r.get("as")])} people) for laughs, sobs, gasps, falls')
 
 
 if __name__ == '__main__':

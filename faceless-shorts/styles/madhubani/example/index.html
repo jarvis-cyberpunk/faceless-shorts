@@ -1,0 +1,12 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Madhubani</title>
+<style>
+@font-face { font-family: 'Yatra'; src: url('fonts/YatraOne-Regular.ttf') format('truetype'); }
+html, body { margin: 0; background: #111; }
+canvas { display: block; height: 100vh; width: auto; }
+body.capture canvas { height: auto; }
+</style></head>
+<body><canvas id="cv" width="1080" height="1920"></canvas>
+<script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+<script type="module" src="src/main.js"></script>
+</body></html>

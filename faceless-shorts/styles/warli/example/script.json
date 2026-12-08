@@ -1,0 +1,38 @@
+{
+  "title": "The Boy Who Painted Instead of Speaking",
+  "theme": "festive",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 2.2,
+  "gap": 0.32,
+  "music": "bed",
+  "pronounce": {
+    "Jivya": "dʒˈiːvjə",
+    "Mashe": "mˈɑːʃeɪ",
+    "Warli": "wˈɑːɹli",
+    "Padma": "pˈʌdmə",
+    "Shri": "ʃɹˈiː"
+  },
+  "sources": [
+    "Jivya Soma Mashe (1934-2018), Warli artist from Dahanu taluka (now Palghar district), Maharashtra: lost his mother as a child of about seven and stopped speaking for years, drawing in the dust instead (Wikipedia, 'Jivya Soma Mashe'; The Hindu and Indian Express obituaries, May 2018)",
+    "Warli wall painting: traditionally made by married women (suvasinis) with white rice paste on mud walls for weddings (the chowk with Palaghata); circles, triangles and lines (Encyclopaedia Britannica / Ministry of Culture, Warli painting; GI tag 2014)",
+    "1970s: Warli painting moves onto paper with the support of the All India Handicrafts Board (Bhaskar Kulkarni, Pupul Jayakar); Mashe paints daily life, not only rituals",
+    "National Award 1976; 'Magiciens de la Terre', Centre Pompidou, Paris, 1989; Prince Claus Award 2009; Padma Shri 2011"
+  ],
+  "lines": [
+    { "text": "In a Warli village north of Mumbai, a seven-year-old boy lost his mother.", "caps": "In a *Warli village north of Mumbai, a seven-year-old boy lost his *mother." },
+    { "text": "After that, he stopped speaking.", "caps": "After that, he stopped *speaking." },
+    { "text": "Instead, he drew little figures in the dust, with a stick.", "caps": "Instead, he *drew little figures in the *dust, with a stick." },
+    { "text": "His name was Jivya Soma Mashe.", "caps": "His name was *Jivya *Soma *Mashe." },
+    { "text": "For centuries, Warli women had painted their mud walls with white rice paste, for weddings.", "caps": "For centuries, Warli *women had painted their mud walls with white *rice paste, for weddings." },
+    { "text": "Circles, triangles and lines. The sun, the moon, people dancing.", "caps": "*Circles, *triangles and *lines. The sun, the moon, people dancing." },
+    { "text": "Men didn't paint. But Jivya painted every single day.", "caps": "Men didn't paint. But Jivya painted *every single *day." },
+    { "text": "Not just weddings. Farmers sowing rice, fishermen, a tiger in the forest, the Tarpa dance.", "caps": "Not just weddings. *Farmers sowing rice, *fishermen, a *tiger in the forest, the *Tarpa dance." },
+    { "text": "In the 1970s, he began painting on paper, and his paintings left the village.", "caps": "In the *1970s, he began painting on *paper, and his paintings left the village." },
+    { "text": "In 1976, he won India's National Award.", "caps": "In *1976, he won India's *National *Award." },
+    { "text": "In 1989, his work hung in a museum in Paris.", "caps": "In *1989, his work hung in a museum in *Paris." },
+    { "text": "And in 2011, he received the Padma Shri.", "caps": "And in *2011, he received the *Padma *Shri." },
+    { "text": "The boy who stopped speaking told his people's story to the whole world.", "caps": "The boy who stopped speaking told his people's story to the *whole *world." }
+  ]
+}
