@@ -1,0 +1,24 @@
+{
+  "title": "The Candy Bar That Invented the Microwave",
+  "look": "diorama", "looks": ["sidescroll"],
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 1.6,
+  "gap": 0.32,
+  "music": "bed",
+  "lines": [
+    { "text": "In 1945, Percy Spencer was testing radar parts at Raytheon.", "caps": "In *1945, *Percy *Spencer was testing radar parts at Raytheon." },
+    { "text": "He had left school at twelve to work in a mill.", "caps": "He had left school at *twelve to work in a mill." },
+    { "text": "One day, he stood beside a magnetron, the tube that powers radar.", "caps": "One day, he stood beside a *magnetron, the tube that powers radar." },
+    { "text": "The candy bar in his pocket had melted.", "caps": "The *candy *bar in his pocket had *melted." },
+    { "text": "Most people would shrug. Percy got curious.", "caps": "Most people would shrug. Percy got *curious." },
+    { "text": "He held popcorn kernels near the tube.", "caps": "He held *popcorn kernels near the tube." },
+    { "text": "They popped all over the lab.", "caps": "They *popped all over the lab." },
+    { "text": "Next, he tried an egg. It shook, then exploded.", "caps": "Next, he tried an *egg. It shook, then *exploded." },
+    { "text": "The waves were heating the food itself.", "caps": "The waves were *heating the food *itself." },
+    { "text": "In 1947, Raytheon sold the first microwave oven, the Radarange.", "caps": "In *1947, Raytheon sold the first microwave oven, the *Radarange." },
+    { "text": "It was nearly six feet tall and weighed about 750 pounds.", "caps": "It was nearly *six *feet tall and weighed about *750 *pounds." },
+    { "text": "Today, there's one in almost every kitchen. Thanks, melted candy bar.", "caps": "Today, there's one in almost every kitchen. Thanks, *melted *candy *bar." }
+  ]
+}

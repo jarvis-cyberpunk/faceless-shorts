@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Comic</title>
+<style>
+@font-face { font-family: 'Bangers'; src: url('fonts/Bangers-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Comic Neue'; font-weight: 700; src: url('fonts/ComicNeue-Bold.ttf') format('truetype'); }
+html, body { margin: 0; background: #111; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; }
+canvas { display: block; height: 100vh; width: auto; }
+body.capture canvas { height: auto; }
+#play { position: fixed; font: 700 30px 'Comic Neue', sans-serif; padding: 18px 36px; border: 4px solid #161214; border-radius: 40px; background: #F7C531; cursor: pointer; }
+</style></head>
+<body>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<button id="play" hidden>PLAY</button>
+<script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+<script type="module" src="src/main.js"></script>
+</body></html>

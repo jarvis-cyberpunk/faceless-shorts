@@ -1,0 +1,47 @@
+{
+ "hero": {
+  "age": "adult",
+  "gender": "f",
+  "tint": {
+   "punkduck_v_neck_top": "#2F8F83"
+  },
+  "hairTint": "#3A2418",
+  "clothes": [
+   "punkduck_v_neck_top",
+   "punkduck_female_tight_jeans",
+   "shoes04"
+  ],
+  "hair": "long01",
+  "skin": "young_african_female"
+ },
+ "friend": {
+  "age": "adult",
+  "gender": "m",
+  "tint": {
+   "namuhekam_male_polo_shirt": "#C9573F"
+  },
+  "hairTint": null,
+  "clothes": [
+   "namuhekam_male_polo_shirt",
+   "punkduck_male_classic_jeans",
+   "shoes04"
+  ],
+  "hair": "short02",
+  "skin": "young_caucasian_male"
+ },
+ "sis": {
+  "age": "kid",
+  "gender": "f",
+  "tint": {
+   "toigo_basic_tucked_t-shirt": "#E0B04A"
+  },
+  "hairTint": null,
+  "clothes": [
+   "toigo_basic_tucked_t-shirt",
+   "elvs_jeans_straight_leg",
+   "shoes01"
+  ],
+  "hair": "o4saken_curly01",
+  "skin": "young_asian_female"
+ }
+}

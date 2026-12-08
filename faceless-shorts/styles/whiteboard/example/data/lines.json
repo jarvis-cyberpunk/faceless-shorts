@@ -1,0 +1,85 @@
+{
+ "duration": 46.901,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Why does cutting an onion make you cry?",
+   "start": 0.5,
+   "end": 2.716
+  },
+  {
+   "i": 1,
+   "text": "It isn't sadness.",
+   "start": 3.017,
+   "end": 4.173
+  },
+  {
+   "i": 2,
+   "text": "It's chemistry, and it's a trap.",
+   "start": 4.473,
+   "end": 6.205
+  },
+  {
+   "i": 3,
+   "text": "An onion is packed with tiny cells, like little water balloons.",
+   "start": 6.505,
+   "end": 10.586
+  },
+  {
+   "i": 4,
+   "text": "Inside them sit sulfur chemicals, and, kept apart, an enzyme.",
+   "start": 10.886,
+   "end": 15.108
+  },
+  {
+   "i": 5,
+   "text": "The moment your knife breaks those cells, the two meet,",
+   "start": 15.408,
+   "end": 18.308
+  },
+  {
+   "i": 6,
+   "text": "and they make a gas that floats up, straight into your eyes.",
+   "start": 18.828,
+   "end": 22.201
+  },
+  {
+   "i": 7,
+   "text": "There, it touches tiny nerves, and your eye shouts: irritant!",
+   "start": 22.501,
+   "end": 26.042
+  },
+  {
+   "i": 8,
+   "text": "So your tear glands flood it, to wash the gas away.",
+   "start": 26.342,
+   "end": 29.34
+  },
+  {
+   "i": 9,
+   "text": "Why would an onion do this? To stop animals from eating it.",
+   "start": 29.64,
+   "end": 33.304
+  },
+  {
+   "i": 10,
+   "text": "Want fewer tears? Chill the onion for half an hour,",
+   "start": 33.604,
+   "end": 36.973
+  },
+  {
+   "i": 11,
+   "text": "and use a sharp knife, so fewer cells get crushed.",
+   "start": 36.973,
+   "end": 40.268
+  },
+  {
+   "i": 12,
+   "text": "So next time an onion makes you cry, remember: it started the fight.",
+   "start": 40.568,
+   "end": 44.601
+  }
+ ]
+}

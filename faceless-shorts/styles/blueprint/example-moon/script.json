@@ -1,0 +1,32 @@
+{
+  "title": "How Do You Land on the Moon?",
+  "theme": "nightcad",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 2.2,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "NASA, 'Saturn V' fact sheets (110.6 m tall, about 2,950 t at liftoff, three stages; first stage burned about 13 t of propellant per second)",
+    "NASA, 'Apollo 11 Mission Overview' (Earth orbit about 28,000 km/h, translunar injection to about 39,000 km/h, three-day coast, lunar orbit insertion burn)",
+    "NASA History Office, 'Apollo Lunar Surface Journal' (powered descent, landing-leg contact probes, 'contact light', engine shutdown)"
+  ],
+  "lines": [
+    { "text": "How do you fly a rocket all the way to the Moon, and land on it?", "caps": "How do you fly a rocket all the way to the *Moon, and *land on it?" },
+    { "text": "It starts with a giant. The Saturn Five stood 110 meters tall and weighed almost 3,000 tonnes.", "caps": "It starts with a *giant. The Saturn V stood *110 meters tall and weighed almost *3,000 tonnes." },
+    { "text": "Most of that weight is fuel. Its engines burned about 13 tonnes of it every second.", "caps": "Most of that weight is *fuel. Its engines burned about *13 tonnes of it every *second." },
+    { "text": "A rocket works by pushing. It throws hot gas down at huge speed, and the gas pushes the rocket up.", "caps": "A rocket works by *pushing. It throws hot gas *down at huge speed, and the gas pushes the rocket *up." },
+    { "text": "As each stage runs dry, it's dropped, so the engines never haul empty tanks.", "caps": "As each *stage runs dry, it's *dropped, so the engines never haul empty tanks." },
+    { "text": "But going up isn't the hard part. To stay in space, you have to go sideways, fast.", "caps": "But going up isn't the hard part. To stay in space, you have to go *sideways, *fast." },
+    { "text": "So the rocket slowly tilts over, until it's racing along at 28,000 kilometers per hour.", "caps": "So the rocket slowly *tilts over, until it's racing along at *28,000 kilometers per hour." },
+    { "text": "At that speed, you're falling around the Earth instead of into it. That's an orbit.", "caps": "At that speed, you're *falling *around the Earth instead of into it. That's an *orbit." },
+    { "text": "Then one more burn pushes you to almost 40,000 kilometers per hour, fast enough to head for the Moon.", "caps": "Then one more *burn pushes you to almost *40,000 kilometers per hour, fast enough to head for the *Moon." },
+    { "text": "The trip is 384,000 kilometers and takes three days. And you don't aim at the Moon. You aim at where it will be.", "caps": "The trip is *384,000 kilometers and takes three *days. And you don't aim at the Moon. You aim at where it *will *be." },
+    { "text": "When you arrive, you fire the engine against your direction of travel, to slow down and get caught in lunar orbit.", "caps": "When you arrive, you fire the engine *against your direction of travel, to *slow down and get *caught in lunar orbit." },
+    { "text": "Now the lander separates. The Moon has no air, so parachutes are useless.", "caps": "Now the *lander separates. The Moon has *no *air, so parachutes are *useless." },
+    { "text": "The only way down is to point the engine at the ground and fire it, slowing the fall all the way.", "caps": "The only way down is to point the engine at the *ground and *fire it, slowing the fall all the way." },
+    { "text": "Just before touchdown, long probes under the legs touch the dust, a light flashes, and the engine shuts off.", "caps": "Just before touchdown, long *probes under the legs touch the *dust, a *light flashes, and the engine shuts *off." },
+    { "text": "Three days, one gentle bump, and you're standing on the Moon.", "caps": "Three days, one gentle *bump, and you're standing on the *Moon." }
+  ]
+}

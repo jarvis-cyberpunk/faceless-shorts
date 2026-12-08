@@ -7,14 +7,14 @@
 The words keep the SCRIPT's spelling with the times Whisper heard. Words Whisper heard differently ("7" vs "seven")
 or missed share the time between their matched neighbours, by length. Also writes data/words.txt to eyeball.
 
-No Whisper (not installed, or its model can't download)? After voice.py the line times are exact anyway, so each
+Non-English script ("lang": "hi") or no Whisper (not installed, or its model can't download)? After voice.py the line times are exact anyway, so each
 line's words are spread inside it by length, with pauses at commas and full stops (within ~0.1-0.2 s of the speech).
 """
-import argparse, json, re, subprocess
+import argparse, json, re, subprocess, unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
 
-norm = lambda w: re.sub(r'[^a-z0-9]+', '', w.lower())
+norm = lambda w: ''.join(c for c in w.lower() if unicodedata.category(c)[0] in 'LMN')   # letters + marks (Devanagari matras) + digits
 
 
 def align(script_words, heard, t0, t1):
@@ -41,19 +41,22 @@ def inline_fallback(P, S):
     L = json.loads((P / 'data/lines.json').read_text())['lines']; words = []
     for i, ln in enumerate(S['lines']):
         toks = [w for w in ln['text'].split() if norm(w)]
-        wts = [len(norm(w)) + 2.5 + (2.5 if w.endswith(',') else 4.5 if re.search(r'[.?!]$', w) and k < len(toks) - 1 else 0) for k, w in enumerate(toks)]
+        wts = [len(norm(w)) + 2.5 + (2.5 if w.endswith(',') else 4.5 if re.search(r'[.?!।]$', w) and k < len(toks) - 1 else 0) for k, w in enumerate(toks)]
         lo, hi = L[i]['start'], L[i]['end']; c = lo; tot = sum(wts)
         for w, wt in zip(toks, wts):
             d = (hi - lo) * wt / tot; speak = d - (hi - lo) * (wt - len(norm(w)) - 2.5) / tot
             words.append({'w': w, 'line': i, 's': round(c, 3), 'e': round(c + speak * 0.92, 3)}); c += d
     (P / 'data/words.json').write_text(json.dumps(words, indent=1))
-    (P / 'data/words.txt').write_text('\n'.join(f"{w['s']:7.2f} {w['e']:7.2f}  L{w['line']:<2d} {w['w']}" for w in words))
+    (P / 'data/words.txt').write_text('\n'.join(f"{w['s']:7.2f} {w['e']:7.2f}  L{w['line']:<2d} {w['w']}" for w in words), encoding='utf-8')
     print(f'data/words.json: {len(words)} words (spread inside the voice line times)')
 
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('project'); ap.add_argument('--audio'); a = ap.parse_args()
-    P = Path(a.project); S = json.loads((P / 'script.json').read_text())
+    P = Path(a.project); S = json.loads((P / 'script.json').read_text(encoding='utf-8'))
+    if not a.audio and (P / 'data/lines.json').exists() and (S.get('lang') or 'en').split('-')[0] != 'en':
+        print(f"lang {S['lang']}: Whisper small.en only hears English; spreading words inside the exact line times")
+        return inline_fallback(P, S)
     try:
         from faster_whisper import WhisperModel
         model = WhisperModel('small.en', device='cpu', compute_type='int8')
@@ -87,7 +90,7 @@ def main():
         L = json.loads((P / 'data/lines.json').read_text())['lines']
         for w in words: lo, hi = L[w['line']]['start'], L[w['line']]['end']; w['s'] = round(min(max(w['s'], lo), hi), 3); w['e'] = round(min(max(w['e'], w['s']), hi), 3)
     (P / 'data/words.json').write_text(json.dumps(words, indent=1))
-    (P / 'data/words.txt').write_text('\n'.join(f"{w['s']:7.2f} {w['e']:7.2f}  L{w['line']:<2d} {w['w']}" for w in words))
+    (P / 'data/words.txt').write_text('\n'.join(f"{w['s']:7.2f} {w['e']:7.2f}  L{w['line']:<2d} {w['w']}" for w in words), encoding='utf-8')
     print(f'data/words.json: {len(words)} words (Whisper heard {len(heard)})')
 
 

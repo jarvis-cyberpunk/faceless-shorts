@@ -1,0 +1,9 @@
+Recorded laughs used for the "laugh" sound (scripts/vocals.py). Credit them in the video description when a video uses them.
+
+laugh-f.wav  cut from "Lachen Mix MM.ogg" by Thirunavukkarasye-Raveendran, CC BY 4.0
+             https://commons.wikimedia.org/wiki/File:Lachen_Mix_MM.ogg
+laugh-m.wav  cut from "Exemplar of joyful laughter" (Different Types of Laughter..., PLoS ONE 2013) by Wildgruber D,
+             Szameitat D, Ethofer T, Bruck C, Alter K, Grodd W, Kreifelts B, CC BY 2.5
+             https://commons.wikimedia.org/wiki/File:Different-Types-of-Laughter-Modulate-Connectivity-within-Distinct-Parts-of-the-Laughter-Perception-pone.0063441.s010.oga
+
+Description line: Laugh sounds: Thirunavukkarasye-Raveendran (CC BY 4.0) / Wildgruber et al. (CC BY 2.5), via Wikimedia Commons.

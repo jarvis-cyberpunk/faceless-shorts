@@ -1,0 +1,79 @@
+{
+ "duration": 35.929,
+ "voice": "am_fenrir",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "What happens if you stop drinking water completely?",
+   "start": 0.35,
+   "end": 2.911
+  },
+  {
+   "i": 1,
+   "text": "Well, at first, you just feel thirsty,",
+   "start": 3.171,
+   "end": 5.169
+  },
+  {
+   "i": 2,
+   "text": "but your kidneys are already holding on to every drop they can,",
+   "start": 5.169,
+   "end": 9.056
+  },
+  {
+   "i": 3,
+   "text": "which is why your pee turns darker.",
+   "start": 9.056,
+   "end": 10.975
+  },
+  {
+   "i": 4,
+   "text": "By day two, there's less water in your blood,",
+   "start": 11.235,
+   "end": 13.685
+  },
+  {
+   "i": 5,
+   "text": "so it gets thicker,",
+   "start": 13.685,
+   "end": 14.625
+  },
+  {
+   "i": 6,
+   "text": "and your heart beats faster just to push it around.",
+   "start": 14.855,
+   "end": 17.661
+  },
+  {
+   "i": 7,
+   "text": "Your cells start shrinking as water gets pulled out of them,",
+   "start": 17.921,
+   "end": 21.101
+  },
+  {
+   "i": 8,
+   "text": "even in your brain, which is one reason your head pounds.",
+   "start": 21.251,
+   "end": 24.43
+  },
+  {
+   "i": 9,
+   "text": "By day three, your kidneys can start shutting down,",
+   "start": 24.69,
+   "end": 27.458
+  },
+  {
+   "i": 10,
+   "text": "which is why most people can only survive about three days without water.",
+   "start": 27.458,
+   "end": 31.957
+  },
+  {
+   "i": 11,
+   "text": "So go grab a glass, before you watch this again.",
+   "start": 32.217,
+   "end": 34.729
+  }
+ ]
+}

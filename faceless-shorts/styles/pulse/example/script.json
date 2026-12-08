@@ -1,0 +1,349 @@
+{
+  "title": "What Happens If You Stop Drinking Water?",
+  "voice": "am_fenrir",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Cleveland Clinic, 'Dehydration' (thirst, dark urine, headache, fast heart rate; severe dehydration can lead to kidney problems)",
+    "Medical News Today, 'How long can you live without water?' (commonly about 3 days, varies with heat, activity and health)",
+    "MSD Manual, 'Dehydration' (the kidneys conserve water via antidiuretic hormone, so urine becomes concentrated and darker)",
+    "Healthline, 'Dehydration headache' (brain tissue can temporarily contract from fluid loss, one cause of the headache)",
+    "Physiology of hypovolemia: less plasma volume makes the heart beat faster to keep blood pressure up"
+  ],
+  "cast": {
+    "seed": 11,
+    "roles": {
+      "hero": {
+        "gender": "f",
+        "age": "adult",
+        "race": "african",
+        "hair": "long01",
+        "bottom": "punkduck_female_tight_jeans",
+        "tint": {
+          "top": "#2F8F83"
+        },
+        "top": "punkduck_v_neck_top",
+        "hairColor": "#3A2418"
+      },
+      "friend": {
+        "gender": "m",
+        "age": "adult",
+        "race": "caucasian",
+        "bottom": "punkduck_male_classic_jeans",
+        "tint": {
+          "top": "#C9573F"
+        },
+        "top": "namuhekam_male_polo_shirt",
+        "height": 0.48
+      },
+      "sis": {
+        "gender": "f",
+        "age": "kid",
+        "race": "asian",
+        "tint": {
+          "top": "#E0B04A"
+        },
+        "top": "toigo_basic_tucked_t-shirt",
+        "hair": "o4saken_curly01",
+        "bottom": "elvs_jeans_straight_leg"
+      }
+    }
+  },
+  "stage": {
+    "apartment": {
+      "hero": {
+        "at": [
+          0.1,
+          -0.62
+        ],
+        "ry": 0
+      },
+      "friend": {
+        "at": [
+          0.8,
+          -0.35
+        ],
+        "ry": -110
+      },
+      "sis": {
+        "at": [
+          -1.42,
+          -1.22
+        ],
+        "ry": 20,
+        "do": "sit"
+      }
+    }
+  },
+  "lines": [
+    {
+      "text": "What happens if you stop drinking water completely?",
+      "caps": "What *happens | if you *stop | drinking *water?",
+      "act": [
+        {
+          "who": "friend",
+          "do": "give",
+          "on": "water",
+          "face": "happy"
+        },
+        {
+          "who": "hero",
+          "do": "shake",
+          "on": "completely",
+          "dur": 0.8,
+          "lookAt": "friend"
+        },
+        {
+          "who": "hero",
+          "do": "crossArms",
+          "at": "end",
+          "lookAt": "friend"
+        }
+      ]
+    },
+    {
+      "text": "Well, at first, you just feel thirsty,",
+      "caps": "At *first | you feel *thirsty",
+      "act": [
+        {
+          "who": "friend",
+          "do": "idle",
+          "at": "start",
+          "face": "worried",
+          "lookAt": "hero"
+        },
+        {
+          "who": "hero",
+          "do": "wipeSweat",
+          "on": "thirsty",
+          "after": -0.15,
+          "dur": 1.1
+        },
+        {
+          "who": "hero",
+          "do": "idle",
+          "at": "end",
+          "face": "tired"
+        }
+      ]
+    },
+    {
+      "text": "but your kidneys are already holding on to every drop they can,",
+      "caps": "Your *kidneys | are *holding on | to every *drop"
+    },
+    {
+      "text": "which is why your pee turns darker.",
+      "caps": "Which is *why | your pee turns *darker"
+    },
+    {
+      "text": "By day two, there's less water in your blood,",
+      "caps": "By day *two | less *water | in your *blood"
+    },
+    {
+      "text": "so it gets thicker,",
+      "caps": "It gets *thicker"
+    },
+    {
+      "text": "and your heart beats faster just to push it around.",
+      "caps": "Your *heart | beats *faster | to *push it",
+      "act": [
+        {
+          "who": "hero",
+          "do": "clutchChest",
+          "on": "just",
+          "after": -0.1
+        }
+      ]
+    },
+    {
+      "text": "Your cells start shrinking as water gets pulled out of them,",
+      "caps": "Your *cells | start *shrinking | water gets *pulled out"
+    },
+    {
+      "text": "even in your brain, which is one reason your head pounds.",
+      "caps": "Even in your *brain | which is one *reason | your head *pounds",
+      "act": [
+        {
+          "who": "hero",
+          "do": "holdHead",
+          "on": "pounds",
+          "after": -0.2
+        },
+        {
+          "who": "sis",
+          "do": "point",
+          "on": "reason",
+          "faceTo": "hero",
+          "face": "worried"
+        }
+      ]
+    },
+    {
+      "text": "By day three, your kidneys can start shutting down,",
+      "caps": "By day *three | your *kidneys | start *shutting down",
+      "act": [
+        {
+          "who": "hero",
+          "do": "tired",
+          "at": "start",
+          "place": [
+            0.35,
+            0.95,
+            0
+          ]
+        },
+        {
+          "who": "friend",
+          "do": "idle",
+          "at": "start",
+          "place": [
+            1.6,
+            0.05,
+            -60
+          ],
+          "lookAt": "hero"
+        },
+        {
+          "who": "sis",
+          "do": "idle",
+          "at": "start",
+          "face": "worried",
+          "lookAt": "hero",
+          "place": [
+            -1.0,
+            0.25,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "text": "which is why most people can only survive about three days without water.",
+      "caps": "Which is *why | most *people | can only *survive | about *three days | without *water",
+      "act": [
+        {
+          "who": "hero",
+          "do": "dizzy",
+          "at": "start"
+        },
+        {
+          "who": "hero",
+          "do": "faint",
+          "on": "survive",
+          "dur": 4.5,
+          "side": "L"
+        },
+        {
+          "who": "friend",
+          "do": "shock",
+          "on": "survive",
+          "after": 0.3,
+          "dur": 0.5
+        },
+        {
+          "who": "friend",
+          "do": "run",
+          "on": "survive",
+          "after": 0.65,
+          "to": [
+            -0.2,
+            0.5
+          ]
+        },
+        {
+          "who": "friend",
+          "do": "crouch",
+          "on": "days",
+          "after": 0.1,
+          "faceTo": [
+            -0.2,
+            1.0
+          ],
+          "face": "worried"
+        },
+        {
+          "who": "sis",
+          "do": "shock",
+          "on": "survive",
+          "after": 0.15,
+          "dur": 1.4
+        },
+        {
+          "who": "sis",
+          "do": "idle",
+          "on": "days",
+          "face": "worried",
+          "lookAt": "hero"
+        }
+      ]
+    },
+    {
+      "text": "So go grab a glass, before you watch this again.",
+      "caps": "So go *grab | a *glass | before you *watch | this *again",
+      "gap": 0.2,
+      "act": [
+        {
+          "who": "hero",
+          "do": "idle",
+          "at": "start",
+          "place": [
+            0.1,
+            -0.62,
+            0
+          ],
+          "face": "neutral"
+        },
+        {
+          "who": "friend",
+          "do": "idle",
+          "at": "start",
+          "place": [
+            0.85,
+            -0.3,
+            -25
+          ]
+        },
+        {
+          "who": "sis",
+          "do": "idle",
+          "at": "start",
+          "place": [
+            -0.55,
+            -0.45,
+            20
+          ]
+        },
+        {
+          "who": "hero",
+          "do": "drink",
+          "on": "before",
+          "after": 0.15,
+          "dur": 1.6
+        },
+        {
+          "who": "hero",
+          "do": "idle",
+          "on": "again",
+          "face": "happy"
+        },
+        {
+          "who": "friend",
+          "do": "point",
+          "on": "before",
+          "after": 0.3,
+          "face": "happy",
+          "dur": 2.2
+        },
+        {
+          "who": "sis",
+          "do": "cheer",
+          "on": "watch",
+          "face": "happy"
+        }
+      ]
+    }
+  ]
+}

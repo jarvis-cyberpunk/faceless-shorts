@@ -1,0 +1,27 @@
+{
+  "title": "The Dog Walk That Invented Velcro",
+  "theme": "golden",
+  "themeOptions": {},
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 1.6,
+  "gap": 0.32,
+  "music": "bed",
+  "sources": [
+    "Lemelson-MIT Program, 'George de Mestral: Hook and Loop Fastener (Velcro)' (1941 walk in the Alps with his dog, burdock burrs under a microscope, nylon and infrared light, patented 1955)",
+    "Velcro Companies, 'Our History' (the name joins the French 'velours' (velvet) and 'crochet' (hook); used by NASA in the Apollo programme)"
+  ],
+  "lines": [
+    { "text": "In 1941, a Swiss engineer took his dog for a walk in the Alps.", "caps": "In *1941, | a Swiss engineer | took his dog | for a walk in the *Alps." },
+    { "text": "When they got home, both of them were covered in burrs.", "caps": "When they got home, | both of them | were covered in *burrs." },
+    { "text": "Most people would just pull them off. George put one under a microscope.", "caps": "Most people would | just pull them off. | George put one | under a *microscope." },
+    { "text": "He saw hundreds of tiny hooks, grabbing every loop they touched.", "caps": "He saw hundreds | of tiny *hooks, | grabbing every *loop | they touched." },
+    { "text": "And it clicked: hooks on one side, loops on the other!", "caps": "And it *clicked: | hooks on one side, | *loops on the other!" },
+    { "text": "The weavers laughed at him. It took ten years to get it right.", "caps": "The weavers | *laughed at him. | It took *ten years | to get it right." },
+    { "text": "The answer was nylon, shaped under hot infrared light.", "caps": "The answer was *nylon, | shaped under | hot *infrared light." },
+    { "text": "He called it Velcro: velours and crochet, French for velvet and hook.", "caps": "He called it *Velcro: | *velours and *crochet, | French for | velvet and hook." },
+    { "text": "Today it's on shoes, jackets, and even NASA space missions.", "caps": "Today it's on *shoes, | *jackets, | and even NASA *space missions." },
+    { "text": "All from one muddy dog walk.", "caps": "All from one | muddy *dog walk." }
+  ]
+}

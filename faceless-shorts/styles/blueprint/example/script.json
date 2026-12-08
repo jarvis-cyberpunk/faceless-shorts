@@ -1,0 +1,27 @@
+{
+  "title": "Why Does a Pressure Cooker Whistle?",
+  "theme": "classic",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 1.8,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "USDA FSIS, 'Pressure Cookers and Food Safety' (water boils at about 250 F / 121 C at 15 psi)",
+    "Encyclopaedia Britannica, 'pressure cooker' (sealed vessel, steam pressure raises the boiling point, weighted relief valve)",
+    "Bureau of Indian Standards IS 2347 (domestic pressure cookers: weight valve plus a separate safety valve)"
+  ],
+  "lines": [
+    { "text": "Why does a pressure cooker whistle?", "caps": "Why does a pressure cooker *whistle?" },
+    { "text": "Inside, water turns into steam, but the lid is sealed, so the steam has nowhere to go.", "caps": "Inside, water turns into *steam, but the lid is *sealed, so the steam has nowhere to go." },
+    { "text": "It packs in tighter and tighter, and the pressure climbs.", "caps": "It packs in tighter and tighter, and the *pressure *climbs." },
+    { "text": "In an open pot, water can't get hotter than 100 degrees. It just boils away.", "caps": "In an *open *pot, water can't get hotter than *100 degrees. It just boils away." },
+    { "text": "But under pressure, water stays liquid up to about 120 degrees.", "caps": "But under pressure, water stays liquid up to about *120 degrees." },
+    { "text": "Hotter water cooks food much faster, often in less than half the time.", "caps": "Hotter water cooks food much *faster, often in less than *half the time." },
+    { "text": "When the pressure gets too high, it lifts the weight on top, and steam rushes out.", "caps": "When the pressure gets too high, it *lifts the *weight on top, and steam rushes out." },
+    { "text": "That's the whistle. It's a safety valve, letting off steam.", "caps": "That's the *whistle. It's a *safety *valve, letting off steam." },
+    { "text": "And if that vent ever gets blocked, a second safety valve pops open.", "caps": "And if that vent ever gets *blocked, a *second safety valve pops open." },
+    { "text": "So every whistle means the pressure hit its limit, and the cooker let it out safely.", "caps": "So every whistle means the pressure hit its *limit, and the cooker let it out *safely." }
+  ]
+}

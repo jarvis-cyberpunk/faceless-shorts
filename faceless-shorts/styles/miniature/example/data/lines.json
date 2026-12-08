@@ -1,0 +1,85 @@
+{
+ "duration": 60.84,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In 1631, the Mughal emperor Shah Jahan lost his beloved wife, Mumtaz Mahal.",
+   "start": 0.5,
+   "end": 7.921
+  },
+  {
+   "i": 1,
+   "text": "She died giving birth to their fourteenth child.",
+   "start": 8.241,
+   "end": 10.835
+  },
+  {
+   "i": 2,
+   "text": "Heartbroken, he promised her a tomb the world had never seen.",
+   "start": 11.155,
+   "end": 14.689
+  },
+  {
+   "i": 3,
+   "text": "20,000 workers came, from across the empire and beyond.",
+   "start": 15.009,
+   "end": 19.034
+  },
+  {
+   "i": 4,
+   "text": "A thousand elephants hauled white marble from Makrana, 250 miles away.",
+   "start": 19.354,
+   "end": 24.882
+  },
+  {
+   "i": 5,
+   "text": "Carvers cut flowers into the marble, and filled them with 28 kinds of gems.",
+   "start": 25.202,
+   "end": 30.288
+  },
+  {
+   "i": 6,
+   "text": "On the great arch, the letters grow bigger as they rise, so from the ground they all look the same size.",
+   "start": 30.608,
+   "end": 37.062
+  },
+  {
+   "i": 7,
+   "text": "For 22 years, the white dome rose beside the Yamuna river.",
+   "start": 37.382,
+   "end": 41.5
+  },
+  {
+   "i": 8,
+   "text": "But his own son, Aurangzeb, seized the throne and locked him in Agra Fort.",
+   "start": 41.82,
+   "end": 46.711
+  },
+  {
+   "i": 9,
+   "text": "For eight years, he watched the Taj from his window.",
+   "start": 47.031,
+   "end": 50.042
+  },
+  {
+   "i": 10,
+   "text": "When he died, they laid him beside Mumtaz.",
+   "start": 50.362,
+   "end": 52.955
+  },
+  {
+   "i": 11,
+   "text": "Today, millions of people come every year to see it.",
+   "start": 53.275,
+   "end": 56.192
+  },
+  {
+   "i": 12,
+   "text": "A promise, kept in marble.",
+   "start": 56.512,
+   "end": 58.12
+  }
+ ]
+}

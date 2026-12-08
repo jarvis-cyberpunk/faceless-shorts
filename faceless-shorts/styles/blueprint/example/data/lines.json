@@ -1,0 +1,67 @@
+{
+ "duration": 47.614,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Why does a pressure cooker whistle?",
+   "start": 0.5,
+   "end": 2.183
+  },
+  {
+   "i": 1,
+   "text": "Inside, water turns into steam, but the lid is sealed, so the steam has nowhere to go.",
+   "start": 2.483,
+   "end": 8.142
+  },
+  {
+   "i": 2,
+   "text": "It packs in tighter and tighter, and the pressure climbs.",
+   "start": 8.442,
+   "end": 11.633
+  },
+  {
+   "i": 3,
+   "text": "In an open pot, water can't get hotter than 100 degrees. It just boils away.",
+   "start": 11.933,
+   "end": 17.727
+  },
+  {
+   "i": 4,
+   "text": "But under pressure, water stays liquid up to about 120 degrees.",
+   "start": 18.027,
+   "end": 22.68
+  },
+  {
+   "i": 5,
+   "text": "Hotter water cooks food much faster, often in less than half the time.",
+   "start": 22.98,
+   "end": 27.229
+  },
+  {
+   "i": 6,
+   "text": "When the pressure gets too high, it lifts the weight on top, and steam rushes out.",
+   "start": 27.529,
+   "end": 32.214
+  },
+  {
+   "i": 7,
+   "text": "That's the whistle. It's a safety valve, letting off steam.",
+   "start": 32.514,
+   "end": 35.772
+  },
+  {
+   "i": 8,
+   "text": "And if that vent ever gets blocked, a second safety valve pops open.",
+   "start": 36.072,
+   "end": 40.543
+  },
+  {
+   "i": 9,
+   "text": "So every whistle means the pressure hit its limit, and the cooker let it out safely.",
+   "start": 40.843,
+   "end": 45.514
+  }
+ ]
+}

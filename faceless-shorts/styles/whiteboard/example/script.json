@@ -1,0 +1,30 @@
+{
+  "title": "Why Onions Make You Cry",
+  "theme": "whiteboard",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.5,
+  "outro": 2.0,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "Library of Congress, Everyday Mysteries: 'Why does chopping an onion make you cry?' (cutting breaks the cells; enzymes act on sulfur compounds and make syn-propanethial-S-oxide, a volatile gas that reaches the eyes and triggers tears; chilling the onion and a sharp knife help)",
+    "Imai S. et al. (2002) 'An onion enzyme that makes the eyes water', Nature 419: 685 (alliinase plus lachrymatory-factor synthase turn the onion's sulfur compounds into the tear gas)",
+    "Encyclopaedia Britannica, 'onion' and 'lacrimal gland' (the gas irritates nerves in the cornea; the lacrimal glands release tears to flush it; the compounds are the plant's defence against animals that eat it)"
+  ],
+  "lines": [
+    { "text": "Why does cutting an onion make you cry?", "caps": "Why does cutting an *onion make you *cry?" },
+    { "text": "It isn't sadness.", "caps": "It isn't *sadness." },
+    { "text": "It's chemistry, and it's a trap.", "caps": "It's *chemistry, and it's a *trap." },
+    { "text": "An onion is packed with tiny cells, like little water balloons.", "caps": "An onion is packed with tiny *cells, like little *water balloons." },
+    { "text": "Inside them sit sulfur chemicals, and, kept apart, an enzyme.", "caps": "Inside them sit *sulfur chemicals, and, kept apart, an *enzyme." },
+    { "text": "The moment your knife breaks those cells, the two meet,", "caps": "The moment your *knife breaks those cells, the two *meet," },
+    { "text": "and they make a gas that floats up, straight into your eyes.", "caps": "and they make a *gas that floats up, straight into your *eyes." },
+    { "text": "There, it touches tiny nerves, and your eye shouts: irritant!", "caps": "There, it touches tiny *nerves, and your eye shouts: *irritant!" },
+    { "text": "So your tear glands flood it, to wash the gas away.", "caps": "So your *tear glands flood it, to *wash the gas away." },
+    { "text": "Why would an onion do this? To stop animals from eating it.", "caps": "Why would an onion do this? To stop *animals from *eating it." },
+    { "text": "Want fewer tears? Chill the onion for half an hour,", "caps": "Want fewer tears? *Chill the onion for *half an hour," },
+    { "text": "and use a sharp knife, so fewer cells get crushed.", "caps": "and use a *sharp knife, so fewer cells get *crushed." },
+    { "text": "So next time an onion makes you cry, remember: it started the fight.", "caps": "So next time an onion makes you *cry, remember: it started the *fight." }
+  ]
+}

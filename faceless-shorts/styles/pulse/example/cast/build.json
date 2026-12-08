@@ -1,0 +1,88 @@
+{
+ "people": [
+  {
+   "name": "hero",
+   "phenotype": {
+    "gender": 0,
+    "age": 0.4393571274075657,
+    "muscle": 0.5009565950371324,
+    "weight": 0.4879476081696339,
+    "height": 0.47695936042815446,
+    "proportions": 0.6942113425582648,
+    "cupsize": 0.4749895434360951,
+    "firmness": 0.5,
+    "race": {
+     "caucasian": 0.08,
+     "african": 0.84,
+     "asian": 0.08
+    }
+   },
+   "skin": "young_african_female",
+   "hair": "long01",
+   "eyebrows": "eyebrow009",
+   "eyelashes": "eyelashes03",
+   "eyes": "brown",
+   "clothes": [
+    "punkduck_v_neck_top",
+    "punkduck_female_tight_jeans",
+    "shoes04"
+   ]
+  },
+  {
+   "name": "friend",
+   "phenotype": {
+    "gender": 1,
+    "age": 0.5085765054542571,
+    "muscle": 0.6025088805239647,
+    "weight": 0.45690619010711087,
+    "height": 0.48,
+    "proportions": 0.7623998006107287,
+    "cupsize": 0.5,
+    "firmness": 0.5,
+    "race": {
+     "caucasian": 0.84,
+     "african": 0.08,
+     "asian": 0.08
+    }
+   },
+   "skin": "young_caucasian_male",
+   "hair": "short02",
+   "eyebrows": "eyebrow005",
+   "eyelashes": "eyelashes01",
+   "eyes": "deepblue",
+   "clothes": [
+    "namuhekam_male_polo_shirt",
+    "punkduck_male_classic_jeans",
+    "shoes04"
+   ]
+  },
+  {
+   "name": "sis",
+   "phenotype": {
+    "gender": 0,
+    "age": 0.19766891295090316,
+    "muscle": 0.43165220406372096,
+    "weight": 0.5,
+    "height": 0.528653652779758,
+    "proportions": 0.5990997170563788,
+    "cupsize": 0.5013074336806312,
+    "firmness": 0.5,
+    "race": {
+     "caucasian": 0.08,
+     "african": 0.08,
+     "asian": 0.84
+    }
+   },
+   "skin": "young_asian_female",
+   "hair": "o4saken_curly01",
+   "eyebrows": "eyebrow006",
+   "eyelashes": "eyelashes02",
+   "eyes": "brown",
+   "clothes": [
+    "toigo_basic_tucked_t-shirt",
+    "elvs_jeans_straight_leg",
+    "shoes01"
+   ]
+  }
+ ]
+}
